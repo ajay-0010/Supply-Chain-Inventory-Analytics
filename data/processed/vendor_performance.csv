@@ -1,0 +1,9 @@
+vendor_id,vendor_name,total_orders,total_spend,avg_lead_time,on_time_pct,cancelled_orders,cancellation_rate
+V005,SwiftVendors,46,1991438.13,6.6,100.0,6.0,13.0
+V004,PrimeMaterials,37,1869383.63,21.0,100.0,3.0,8.1
+V006,EastTrade Corp,45,1748738.8199999998,13.4,100.0,5.0,11.1
+V007,NorthParts Ltd,35,1313789.6400000001,9.1,100.0,2.0,5.7
+V002,GlobalSupply Co,48,1299245.1199999999,15.3,100.0,5.0,10.4
+V001,TechParts Ltd,38,1237077.2200000002,8.3,100.0,5.0,13.2
+V003,QuickStock Inc,29,1229961.47,11.7,100.0,3.0,10.3
+V008,SouthSupply Co,22,755315.92,15.7,100.0,2.0,9.1

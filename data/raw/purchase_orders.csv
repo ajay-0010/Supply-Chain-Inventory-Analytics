@@ -1,0 +1,301 @@
+po_id,vendor_id,vendor_name,product_id,product_name,category,warehouse_id,warehouse_name,order_date,delivery_date,quantity,unit_price,total_value,status,lead_time_days
+PO1000,V002,GlobalSupply Co,P001,Steel Rods,Raw Material,WH04,Chennai East,2024-11-23,2024-12-06,62,89.11,5524.59,Delivered,13
+PO1001,V005,SwiftVendors,P002,Copper Wire,Raw Material,WH01,Mumbai Central,2024-03-12,2024-03-16,396,125.78,49807.31,Delivered,4
+PO1002,V001,TechParts Ltd,P006,Circuit Boards,Component,WH04,Chennai East,2024-10-29,2024-11-09,66,308.03,20329.73,Delivered,11
+PO1003,V007,NorthParts Ltd,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,2024-09-15,2024-09-21,337,89.28,30086.66,Delivered,6
+PO1004,V005,SwiftVendors,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,2024-10-06,2024-10-15,162,94.03,15233.67,Delivered,9
+PO1005,V006,EastTrade Corp,P002,Copper Wire,Raw Material,WH04,Chennai East,2024-01-04,2024-01-16,407,118.14,48084.1,Delivered,12
+PO1006,V005,SwiftVendors,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,2024-04-20,2024-04-28,102,41.33,4216.14,Delivered,8
+PO1007,V006,EastTrade Corp,P007,Glass Panels,Raw Material,WH01,Mumbai Central,2024-06-25,2024-07-09,463,68.15,31554.26,Delivered,14
+PO1008,V004,PrimeMaterials,P002,Copper Wire,Raw Material,WH02,Delhi North,2024-03-04,2024-03-28,90,121.25,10912.41,Cancelled,24
+PO1009,V001,TechParts Ltd,P001,Steel Rods,Raw Material,WH04,Chennai East,2024-11-12,2024-11-22,345,79.77,27520.27,Delivered,10
+PO1010,V002,GlobalSupply Co,P008,Bolt Sets,Fastener,WH04,Chennai East,2024-12-04,2024-12-19,445,7.66,3410.04,Delivered,15
+PO1011,V006,EastTrade Corp,P007,Glass Panels,Raw Material,WH02,Delhi North,2024-04-29,2024-05-10,244,71.67,17487.38,Delivered,11
+PO1012,V005,SwiftVendors,P009,Hydraulic Pipes,Component,WH01,Mumbai Central,2024-07-05,2024-07-10,239,174.79,41774.75,Pending,5
+PO1013,V005,SwiftVendors,P008,Bolt Sets,Fastener,WH01,Mumbai Central,2024-12-25,2024-12-29,361,8.22,2965.96,Delivered,4
+PO1014,V001,TechParts Ltd,P008,Bolt Sets,Fastener,WH01,Mumbai Central,2024-05-05,2024-05-12,286,7.81,2232.84,In Transit,7
+PO1015,V006,EastTrade Corp,P009,Hydraulic Pipes,Component,WH04,Chennai East,2024-11-23,2024-12-06,400,173.67,69469.67,Pending,13
+PO1016,V002,GlobalSupply Co,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,2024-01-29,2024-02-13,470,86.11,40471.66,Delivered,15
+PO1017,V002,GlobalSupply Co,P007,Glass Panels,Raw Material,WH03,Bangalore South,2024-05-17,2024-05-30,158,81.2,12829.13,Delivered,13
+PO1018,V006,EastTrade Corp,P001,Steel Rods,Raw Material,WH01,Mumbai Central,2024-06-10,2024-06-23,385,84.99,32719.97,Cancelled,13
+PO1019,V002,GlobalSupply Co,P008,Bolt Sets,Fastener,WH03,Bangalore South,2024-11-25,2024-12-14,123,7.62,937.73,Delivered,19
+PO1020,V002,GlobalSupply Co,P002,Copper Wire,Raw Material,WH01,Mumbai Central,2024-10-14,2024-10-30,432,122.03,52716.99,Cancelled,16
+PO1021,V007,NorthParts Ltd,P009,Hydraulic Pipes,Component,WH02,Delhi North,2024-07-23,2024-08-03,162,197.9,32060.4,Delivered,11
+PO1022,V004,PrimeMaterials,P006,Circuit Boards,Component,WH03,Bangalore South,2024-09-09,2024-09-28,436,309.2,134812.91,Delivered,19
+PO1023,V002,GlobalSupply Co,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,2024-11-17,2024-12-01,455,98.43,44785.26,Delivered,14
+PO1024,V005,SwiftVendors,P002,Copper Wire,Raw Material,WH03,Bangalore South,2024-07-16,2024-07-25,355,131.91,46826.95,Delivered,9
+PO1025,V007,NorthParts Ltd,P008,Bolt Sets,Fastener,WH03,Bangalore South,2024-10-10,2024-10-16,398,8.35,3324.56,Pending,6
+PO1026,V003,QuickStock Inc,P008,Bolt Sets,Fastener,WH02,Delhi North,2024-10-01,2024-10-13,443,8.23,3643.91,Delivered,12
+PO1027,V001,TechParts Ltd,P004,Rubber Gaskets,Component,WH04,Chennai East,2024-08-10,2024-08-17,282,10.81,3047.8,Pending,7
+PO1028,V001,TechParts Ltd,P009,Hydraulic Pipes,Component,WH03,Bangalore South,2024-05-14,2024-05-21,309,194.85,60210.07,Cancelled,7
+PO1029,V001,TechParts Ltd,P006,Circuit Boards,Component,WH03,Bangalore South,2024-06-01,2024-06-09,128,331.43,42422.55,Delivered,8
+PO1030,V002,GlobalSupply Co,P006,Circuit Boards,Component,WH01,Mumbai Central,2024-09-28,2024-10-10,356,328.04,116783.17,Delivered,12
+PO1031,V004,PrimeMaterials,P010,Electronic Sensors,Component,WH04,Chennai East,2024-07-04,2024-07-26,172,410.21,70556.68,Cancelled,22
+PO1032,V003,QuickStock Inc,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,2024-02-10,2024-02-19,424,94.73,40167.14,Delivered,9
+PO1033,V002,GlobalSupply Co,P010,Electronic Sensors,Component,WH02,Delhi North,2024-09-29,2024-10-13,115,464.38,53403.42,In Transit,14
+PO1034,V006,EastTrade Corp,P001,Steel Rods,Raw Material,WH02,Delhi North,2024-03-25,2024-04-08,320,91.33,29226.04,Delivered,14
+PO1035,V002,GlobalSupply Co,P004,Rubber Gaskets,Component,WH04,Chennai East,2024-04-18,2024-05-03,415,11.55,4792.47,In Transit,15
+PO1036,V001,TechParts Ltd,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,2024-11-28,2024-12-08,274,48.6,13315.45,Delivered,10
+PO1037,V001,TechParts Ltd,P009,Hydraulic Pipes,Component,WH02,Delhi North,2024-05-06,2024-05-14,82,174.17,14282.03,Delivered,8
+PO1038,V008,SouthSupply Co,P007,Glass Panels,Raw Material,WH02,Delhi North,2024-04-27,2024-05-13,53,68.56,3633.94,Delivered,16
+PO1039,V002,GlobalSupply Co,P003,Plastic Sheets,Raw Material,WH02,Delhi North,2024-04-27,2024-05-10,66,48.24,3183.62,Delivered,13
+PO1040,V007,NorthParts Ltd,P009,Hydraulic Pipes,Component,WH02,Delhi North,2024-05-01,2024-05-11,392,179.47,70354.17,Delivered,10
+PO1041,V005,SwiftVendors,P001,Steel Rods,Raw Material,WH01,Mumbai Central,2024-10-19,2024-10-29,174,89.84,15631.9,Cancelled,10
+PO1042,V006,EastTrade Corp,P002,Copper Wire,Raw Material,WH04,Chennai East,2024-04-07,2024-04-18,99,123.82,12257.74,Delivered,11
+PO1043,V004,PrimeMaterials,P004,Rubber Gaskets,Component,WH03,Bangalore South,2024-07-29,2024-08-23,492,12.55,6174.49,Pending,25
+PO1044,V005,SwiftVendors,P007,Glass Panels,Raw Material,WH02,Delhi North,2024-11-26,2024-11-30,81,73.54,5956.68,Delivered,4
+PO1045,V002,GlobalSupply Co,P004,Rubber Gaskets,Component,WH02,Delhi North,2024-02-25,2024-03-11,148,11.26,1665.96,Delivered,15
+PO1046,V002,GlobalSupply Co,P008,Bolt Sets,Fastener,WH04,Chennai East,2024-08-04,2024-08-18,192,7.94,1524.52,Cancelled,14
+PO1047,V005,SwiftVendors,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,2024-02-08,2024-02-18,463,48.25,22340.74,Delivered,10
+PO1048,V001,TechParts Ltd,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,2024-01-26,2024-01-31,97,103.1,10000.79,Cancelled,5
+PO1049,V007,NorthParts Ltd,P003,Plastic Sheets,Raw Material,WH03,Bangalore South,2024-03-26,2024-04-07,298,44.83,13360.0,Cancelled,12
+PO1050,V005,SwiftVendors,P002,Copper Wire,Raw Material,WH03,Bangalore South,2024-01-31,2024-02-05,244,108.05,26364.62,Delivered,5
+PO1051,V004,PrimeMaterials,P004,Rubber Gaskets,Component,WH03,Bangalore South,2024-08-20,2024-09-11,266,12.47,3317.5,Pending,22
+PO1052,V004,PrimeMaterials,P004,Rubber Gaskets,Component,WH02,Delhi North,2024-10-11,2024-11-05,129,11.26,1451.99,Delivered,25
+PO1053,V001,TechParts Ltd,P007,Glass Panels,Raw Material,WH02,Delhi North,2024-01-30,2024-02-04,432,72.2,31192.16,Delivered,5
+PO1054,V001,TechParts Ltd,P006,Circuit Boards,Component,WH04,Chennai East,2024-09-01,2024-09-08,79,371.33,29335.3,Delivered,7
+PO1055,V003,QuickStock Inc,P006,Circuit Boards,Component,WH01,Mumbai Central,2024-04-05,2024-04-14,354,310.62,109959.95,Cancelled,9
+PO1056,V006,EastTrade Corp,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,2024-07-25,2024-08-05,341,90.18,30750.73,Delivered,11
+PO1057,V001,TechParts Ltd,P004,Rubber Gaskets,Component,WH01,Mumbai Central,2024-11-13,2024-11-19,264,12.38,3267.71,Delivered,6
+PO1058,V001,TechParts Ltd,P004,Rubber Gaskets,Component,WH03,Bangalore South,2024-06-10,2024-06-19,154,12.41,1910.73,Delivered,9
+PO1059,V001,TechParts Ltd,P003,Plastic Sheets,Raw Material,WH04,Chennai East,2024-05-15,2024-05-26,117,46.55,5445.79,Delivered,11
+PO1060,V008,SouthSupply Co,P006,Circuit Boards,Component,WH02,Delhi North,2024-06-10,2024-06-24,54,337.16,18206.82,In Transit,14
+PO1061,V004,PrimeMaterials,P010,Electronic Sensors,Component,WH02,Delhi North,2024-02-21,2024-03-11,325,424.18,137859.76,Delivered,19
+PO1062,V007,NorthParts Ltd,P002,Copper Wire,Raw Material,WH01,Mumbai Central,2024-06-27,2024-07-04,500,113.86,56931.41,Delivered,7
+PO1063,V003,QuickStock Inc,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,2024-08-12,2024-08-24,363,104.19,37822.14,Cancelled,12
+PO1064,V005,SwiftVendors,P001,Steel Rods,Raw Material,WH04,Chennai East,2024-09-27,2024-09-30,391,90.39,35342.79,Delivered,3
+PO1065,V008,SouthSupply Co,P007,Glass Panels,Raw Material,WH04,Chennai East,2024-12-05,2024-12-19,499,69.51,34687.67,Delivered,14
+PO1066,V007,NorthParts Ltd,P009,Hydraulic Pipes,Component,WH03,Bangalore South,2024-02-24,2024-03-03,189,172.14,32535.07,Delivered,8
+PO1067,V005,SwiftVendors,P001,Steel Rods,Raw Material,WH03,Bangalore South,2024-06-24,2024-06-30,401,87.28,35000.1,Delivered,6
+PO1068,V005,SwiftVendors,P007,Glass Panels,Raw Material,WH03,Bangalore South,2024-09-07,2024-09-14,483,68.26,32970.54,Delivered,7
+PO1069,V004,PrimeMaterials,P007,Glass Panels,Raw Material,WH01,Mumbai Central,2024-05-21,2024-06-08,51,72.5,3697.67,Delivered,18
+PO1070,V004,PrimeMaterials,P006,Circuit Boards,Component,WH03,Bangalore South,2024-05-14,2024-06-03,429,336.04,144163.23,Pending,20
+PO1071,V006,EastTrade Corp,P002,Copper Wire,Raw Material,WH02,Delhi North,2024-10-14,2024-10-24,107,109.81,11749.23,Cancelled,10
+PO1072,V005,SwiftVendors,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,2024-03-17,2024-03-20,477,92.52,44129.7,Delivered,3
+PO1073,V001,TechParts Ltd,P006,Circuit Boards,Component,WH03,Bangalore South,2024-08-08,2024-08-15,71,326.96,23214.27,Cancelled,7
+PO1074,V002,GlobalSupply Co,P001,Steel Rods,Raw Material,WH02,Delhi North,2024-01-21,2024-02-07,157,88.1,13830.94,Pending,17
+PO1075,V007,NorthParts Ltd,P002,Copper Wire,Raw Material,WH04,Chennai East,2024-06-30,2024-07-12,367,125.99,46237.4,In Transit,12
+PO1076,V005,SwiftVendors,P006,Circuit Boards,Component,WH02,Delhi North,2024-05-01,2024-05-06,459,361.13,165759.81,Cancelled,5
+PO1077,V006,EastTrade Corp,P001,Steel Rods,Raw Material,WH02,Delhi North,2024-01-13,2024-01-25,427,92.22,39376.35,Pending,12
+PO1078,V004,PrimeMaterials,P007,Glass Panels,Raw Material,WH03,Bangalore South,2024-07-29,2024-08-19,186,69.89,12999.16,Pending,21
+PO1079,V008,SouthSupply Co,P008,Bolt Sets,Fastener,WH03,Bangalore South,2024-07-14,2024-07-27,489,7.95,3889.07,Delivered,13
+PO1080,V006,EastTrade Corp,P010,Electronic Sensors,Component,WH02,Delhi North,2024-08-23,2024-09-07,206,478.85,98642.74,Cancelled,15
+PO1081,V004,PrimeMaterials,P010,Electronic Sensors,Component,WH03,Bangalore South,2024-04-24,2024-05-12,387,422.38,163461.71,Delivered,18
+PO1082,V003,QuickStock Inc,P008,Bolt Sets,Fastener,WH01,Mumbai Central,2024-02-05,2024-02-17,229,8.23,1883.84,Delivered,12
+PO1083,V005,SwiftVendors,P010,Electronic Sensors,Component,WH01,Mumbai Central,2024-10-01,2024-10-09,64,415.38,26584.37,In Transit,8
+PO1084,V004,PrimeMaterials,P010,Electronic Sensors,Component,WH04,Chennai East,2024-04-01,2024-04-23,69,414.76,28618.18,Delivered,22
+PO1085,V004,PrimeMaterials,P009,Hydraulic Pipes,Component,WH03,Bangalore South,2024-06-09,2024-07-03,360,197.43,71075.7,Delivered,24
+PO1086,V006,EastTrade Corp,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,2024-10-22,2024-11-04,180,40.9,7361.91,Delivered,13
+PO1087,V007,NorthParts Ltd,P010,Electronic Sensors,Component,WH03,Bangalore South,2024-09-23,2024-10-02,236,443.82,104740.76,In Transit,9
+PO1088,V001,TechParts Ltd,P009,Hydraulic Pipes,Component,WH02,Delhi North,2024-06-18,2024-06-28,389,192.53,74893.61,Pending,10
+PO1089,V003,QuickStock Inc,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,2024-06-02,2024-06-14,391,44.18,17272.63,Delivered,12
+PO1090,V004,PrimeMaterials,P003,Plastic Sheets,Raw Material,WH02,Delhi North,2024-05-31,2024-06-20,148,44.28,6554.03,In Transit,20
+PO1091,V003,QuickStock Inc,P010,Electronic Sensors,Component,WH03,Bangalore South,2024-12-12,2024-12-22,365,456.22,166520.11,Delivered,10
+PO1092,V002,GlobalSupply Co,P006,Circuit Boards,Component,WH03,Bangalore South,2024-01-01,2024-01-17,196,320.29,62777.31,Pending,16
+PO1093,V005,SwiftVendors,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,2024-11-06,2024-11-14,288,93.89,27041.45,Pending,8
+PO1094,V008,SouthSupply Co,P004,Rubber Gaskets,Component,WH02,Delhi North,2024-09-18,2024-10-08,456,12.96,5911.05,Pending,20
+PO1095,V008,SouthSupply Co,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,2024-03-27,2024-04-10,195,95.29,18582.25,Delivered,14
+PO1096,V007,NorthParts Ltd,P007,Glass Panels,Raw Material,WH03,Bangalore South,2024-06-20,2024-06-27,469,81.78,38354.82,Delivered,7
+PO1097,V008,SouthSupply Co,P009,Hydraulic Pipes,Component,WH03,Bangalore South,2024-06-07,2024-06-23,462,169.17,78155.93,Delivered,16
+PO1098,V003,QuickStock Inc,P006,Circuit Boards,Component,WH01,Mumbai Central,2024-05-05,2024-05-20,362,363.78,131689.14,Delivered,15
+PO1099,V002,GlobalSupply Co,P008,Bolt Sets,Fastener,WH03,Bangalore South,2024-07-31,2024-08-15,417,8.31,3467.01,Delivered,15
+PO1100,V005,SwiftVendors,P008,Bolt Sets,Fastener,WH03,Bangalore South,2024-05-04,2024-05-09,385,8.3,3195.58,Cancelled,5
+PO1101,V005,SwiftVendors,P007,Glass Panels,Raw Material,WH01,Mumbai Central,2024-02-24,2024-03-04,162,70.14,11362.4,In Transit,9
+PO1102,V001,TechParts Ltd,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,2024-09-22,2024-10-04,75,96.09,7206.8,In Transit,12
+PO1103,V002,GlobalSupply Co,P010,Electronic Sensors,Component,WH01,Mumbai Central,2024-03-03,2024-03-22,118,477.13,56301.04,Pending,19
+PO1104,V008,SouthSupply Co,P006,Circuit Boards,Component,WH03,Bangalore South,2024-10-13,2024-10-31,436,366.62,159845.0,Delivered,18
+PO1105,V002,GlobalSupply Co,P002,Copper Wire,Raw Material,WH03,Bangalore South,2024-09-15,2024-10-03,475,129.76,61638.14,Delivered,18
+PO1106,V006,EastTrade Corp,P010,Electronic Sensors,Component,WH02,Delhi North,2024-03-22,2024-04-08,280,428.33,119931.63,Delivered,17
+PO1107,V001,TechParts Ltd,P003,Plastic Sheets,Raw Material,WH03,Bangalore South,2024-11-22,2024-12-01,442,47.5,20994.59,Delivered,9
+PO1108,V004,PrimeMaterials,P004,Rubber Gaskets,Component,WH04,Chennai East,2024-05-02,2024-05-24,275,10.99,3021.14,Delivered,22
+PO1109,V005,SwiftVendors,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,2024-05-19,2024-05-27,213,102.47,21825.58,Delivered,8
+PO1110,V003,QuickStock Inc,P004,Rubber Gaskets,Component,WH01,Mumbai Central,2024-03-18,2024-03-29,246,12.47,3066.51,Pending,11
+PO1111,V001,TechParts Ltd,P009,Hydraulic Pipes,Component,WH03,Bangalore South,2024-02-02,2024-02-13,258,173.91,44869.23,Delivered,11
+PO1112,V006,EastTrade Corp,P008,Bolt Sets,Fastener,WH02,Delhi North,2024-02-01,2024-02-14,476,7.87,3747.18,In Transit,13
+PO1113,V001,TechParts Ltd,P001,Steel Rods,Raw Material,WH02,Delhi North,2024-10-26,2024-10-31,488,91.47,44637.93,Delivered,5
+PO1114,V001,TechParts Ltd,P008,Bolt Sets,Fastener,WH02,Delhi North,2024-09-01,2024-09-06,230,7.68,1765.89,Delivered,5
+PO1115,V003,QuickStock Inc,P001,Steel Rods,Raw Material,WH03,Bangalore South,2024-08-02,2024-08-13,299,80.23,23988.82,Delivered,11
+PO1116,V006,EastTrade Corp,P001,Steel Rods,Raw Material,WH03,Bangalore South,2024-01-15,2024-01-31,222,87.87,19507.33,Pending,16
+PO1117,V006,EastTrade Corp,P001,Steel Rods,Raw Material,WH02,Delhi North,2024-03-25,2024-04-11,115,93.17,10714.81,Delivered,17
+PO1118,V007,NorthParts Ltd,P006,Circuit Boards,Component,WH03,Bangalore South,2024-07-20,2024-07-26,92,349.71,32173.04,Delivered,6
+PO1119,V002,GlobalSupply Co,P009,Hydraulic Pipes,Component,WH03,Bangalore South,2024-08-24,2024-09-07,75,171.37,12852.42,Delivered,14
+PO1120,V006,EastTrade Corp,P003,Plastic Sheets,Raw Material,WH02,Delhi North,2024-08-20,2024-09-04,222,47.35,10511.94,Delivered,15
+PO1121,V001,TechParts Ltd,P008,Bolt Sets,Fastener,WH04,Chennai East,2024-08-03,2024-08-12,477,7.33,3496.91,Delivered,9
+PO1122,V004,PrimeMaterials,P008,Bolt Sets,Fastener,WH04,Chennai East,2024-10-03,2024-10-21,229,7.56,1730.96,Delivered,18
+PO1123,V001,TechParts Ltd,P005,Aluminum Sheets,Raw Material,WH04,Chennai East,2024-11-29,2024-12-04,436,86.09,37535.05,Delivered,5
+PO1124,V007,NorthParts Ltd,P005,Aluminum Sheets,Raw Material,WH04,Chennai East,2024-01-11,2024-01-19,172,87.9,15118.49,Pending,8
+PO1125,V002,GlobalSupply Co,P003,Plastic Sheets,Raw Material,WH02,Delhi North,2024-10-15,2024-10-30,288,46.8,13477.01,Pending,15
+PO1126,V008,SouthSupply Co,P009,Hydraulic Pipes,Component,WH02,Delhi North,2024-03-26,2024-04-09,448,191.49,85789.69,In Transit,14
+PO1127,V002,GlobalSupply Co,P002,Copper Wire,Raw Material,WH02,Delhi North,2024-02-25,2024-03-08,209,121.82,25460.2,In Transit,12
+PO1128,V001,TechParts Ltd,P007,Glass Panels,Raw Material,WH02,Delhi North,2024-07-11,2024-07-22,416,70.47,29317.58,Delivered,11
+PO1129,V006,EastTrade Corp,P009,Hydraulic Pipes,Component,WH02,Delhi North,2024-11-17,2024-11-30,102,187.1,19084.09,Delivered,13
+PO1130,V006,EastTrade Corp,P007,Glass Panels,Raw Material,WH03,Bangalore South,2024-12-16,2024-12-27,457,82.26,37591.75,Pending,11
+PO1131,V001,TechParts Ltd,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,2024-06-26,2024-07-07,388,43.84,17008.03,Delivered,11
+PO1132,V003,QuickStock Inc,P003,Plastic Sheets,Raw Material,WH02,Delhi North,2024-06-23,2024-07-01,484,44.28,21431.78,Delivered,8
+PO1133,V003,QuickStock Inc,P003,Plastic Sheets,Raw Material,WH04,Chennai East,2024-08-09,2024-08-22,375,48.52,18196.57,Delivered,13
+PO1134,V005,SwiftVendors,P005,Aluminum Sheets,Raw Material,WH04,Chennai East,2024-03-19,2024-03-28,140,99.44,13921.9,In Transit,9
+PO1135,V006,EastTrade Corp,P003,Plastic Sheets,Raw Material,WH02,Delhi North,2024-05-18,2024-06-04,288,44.42,12793.01,Pending,17
+PO1136,V004,PrimeMaterials,P010,Electronic Sensors,Component,WH04,Chennai East,2024-05-17,2024-06-09,486,427.09,207567.96,In Transit,23
+PO1137,V002,GlobalSupply Co,P010,Electronic Sensors,Component,WH03,Bangalore South,2024-05-22,2024-06-10,174,472.54,82222.46,Delivered,19
+PO1138,V001,TechParts Ltd,P009,Hydraulic Pipes,Component,WH04,Chennai East,2024-12-08,2024-12-19,222,163.03,36193.37,Cancelled,11
+PO1139,V005,SwiftVendors,P004,Rubber Gaskets,Component,WH01,Mumbai Central,2024-04-03,2024-04-13,158,11.65,1840.95,Delivered,10
+PO1140,V007,NorthParts Ltd,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,2024-05-23,2024-06-02,334,40.59,13557.51,In Transit,10
+PO1141,V006,EastTrade Corp,P009,Hydraulic Pipes,Component,WH04,Chennai East,2024-02-13,2024-02-26,418,176.63,73831.93,Delivered,13
+PO1142,V005,SwiftVendors,P009,Hydraulic Pipes,Component,WH03,Bangalore South,2024-05-03,2024-05-13,380,187.63,71298.0,Delivered,10
+PO1143,V003,QuickStock Inc,P001,Steel Rods,Raw Material,WH04,Chennai East,2024-01-09,2024-01-18,200,80.27,16053.43,Pending,9
+PO1144,V001,TechParts Ltd,P003,Plastic Sheets,Raw Material,WH04,Chennai East,2024-06-05,2024-06-15,292,45.48,13280.53,Delivered,10
+PO1145,V002,GlobalSupply Co,P003,Plastic Sheets,Raw Material,WH02,Delhi North,2024-10-08,2024-10-25,230,46.83,10769.91,Delivered,17
+PO1146,V002,GlobalSupply Co,P001,Steel Rods,Raw Material,WH02,Delhi North,2024-05-08,2024-05-23,111,88.76,9852.56,Delivered,15
+PO1147,V006,EastTrade Corp,P009,Hydraulic Pipes,Component,WH04,Chennai East,2024-10-01,2024-10-13,148,169.79,25128.9,Delivered,12
+PO1148,V005,SwiftVendors,P003,Plastic Sheets,Raw Material,WH04,Chennai East,2024-10-28,2024-11-04,101,47.99,4847.36,Delivered,7
+PO1149,V002,GlobalSupply Co,P001,Steel Rods,Raw Material,WH04,Chennai East,2024-07-03,2024-07-17,204,76.74,15655.07,Delivered,14
+PO1150,V001,TechParts Ltd,P004,Rubber Gaskets,Component,WH03,Bangalore South,2024-05-20,2024-05-25,77,12.13,933.86,Pending,5
+PO1151,V002,GlobalSupply Co,P001,Steel Rods,Raw Material,WH01,Mumbai Central,2024-03-05,2024-03-24,102,91.34,9316.3,Delivered,19
+PO1152,V006,EastTrade Corp,P004,Rubber Gaskets,Component,WH02,Delhi North,2024-08-28,2024-09-14,275,11.62,3194.87,In Transit,17
+PO1153,V003,QuickStock Inc,P004,Rubber Gaskets,Component,WH02,Delhi North,2024-05-09,2024-05-24,108,12.77,1379.49,Delivered,15
+PO1154,V003,QuickStock Inc,P010,Electronic Sensors,Component,WH03,Bangalore South,2024-02-07,2024-02-15,127,418.43,53140.33,Delivered,8
+PO1155,V007,NorthParts Ltd,P006,Circuit Boards,Component,WH01,Mumbai Central,2024-06-04,2024-06-11,177,314.05,55587.68,Pending,7
+PO1156,V003,QuickStock Inc,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,2024-11-06,2024-11-17,447,95.43,42656.71,Delivered,11
+PO1157,V004,PrimeMaterials,P009,Hydraulic Pipes,Component,WH03,Bangalore South,2024-08-14,2024-09-05,490,183.19,89761.58,Delivered,22
+PO1158,V006,EastTrade Corp,P001,Steel Rods,Raw Material,WH02,Delhi North,2024-10-18,2024-10-28,362,92.82,33601.51,Delivered,10
+PO1159,V005,SwiftVendors,P001,Steel Rods,Raw Material,WH03,Bangalore South,2024-04-16,2024-04-22,185,87.73,16229.55,Delivered,6
+PO1160,V007,NorthParts Ltd,P006,Circuit Boards,Component,WH02,Delhi North,2024-03-29,2024-04-05,130,306.18,39803.65,Delivered,7
+PO1161,V004,PrimeMaterials,P003,Plastic Sheets,Raw Material,WH02,Delhi North,2024-10-31,2024-11-25,199,40.79,8117.96,Delivered,25
+PO1162,V008,SouthSupply Co,P006,Circuit Boards,Component,WH01,Mumbai Central,2024-05-24,2024-06-13,86,352.74,30335.83,In Transit,20
+PO1163,V005,SwiftVendors,P010,Electronic Sensors,Component,WH01,Mumbai Central,2024-11-16,2024-11-22,267,415.33,110893.07,Delivered,6
+PO1164,V007,NorthParts Ltd,P007,Glass Panels,Raw Material,WH02,Delhi North,2024-03-17,2024-03-27,473,69.63,32936.67,Delivered,10
+PO1165,V008,SouthSupply Co,P009,Hydraulic Pipes,Component,WH03,Bangalore South,2024-06-06,2024-06-23,274,166.48,45614.62,Pending,17
+PO1166,V003,QuickStock Inc,P009,Hydraulic Pipes,Component,WH04,Chennai East,2024-12-24,2025-01-07,189,180.02,34023.21,Delivered,14
+PO1167,V006,EastTrade Corp,P008,Bolt Sets,Fastener,WH04,Chennai East,2024-02-11,2024-02-21,271,8.38,2269.69,Delivered,10
+PO1168,V004,PrimeMaterials,P003,Plastic Sheets,Raw Material,WH04,Chennai East,2024-01-14,2024-02-02,167,49.16,8209.25,Cancelled,19
+PO1169,V004,PrimeMaterials,P009,Hydraulic Pipes,Component,WH03,Bangalore South,2024-10-21,2024-11-08,441,186.2,82115.14,Delivered,18
+PO1170,V008,SouthSupply Co,P006,Circuit Boards,Component,WH03,Bangalore South,2024-01-21,2024-02-05,290,341.29,98973.97,Delivered,15
+PO1171,V005,SwiftVendors,P001,Steel Rods,Raw Material,WH02,Delhi North,2024-05-22,2024-05-27,349,83.91,29284.61,Cancelled,5
+PO1172,V003,QuickStock Inc,P007,Glass Panels,Raw Material,WH03,Bangalore South,2024-02-16,2024-03-02,228,73.63,16786.55,Delivered,15
+PO1173,V007,NorthParts Ltd,P001,Steel Rods,Raw Material,WH03,Bangalore South,2024-02-23,2024-03-02,218,83.5,18202.56,Delivered,8
+PO1174,V006,EastTrade Corp,P009,Hydraulic Pipes,Component,WH02,Delhi North,2024-12-05,2024-12-21,466,189.38,88250.14,Delivered,16
+PO1175,V007,NorthParts Ltd,P002,Copper Wire,Raw Material,WH03,Bangalore South,2024-02-15,2024-02-26,179,115.76,20720.78,In Transit,11
+PO1176,V004,PrimeMaterials,P008,Bolt Sets,Fastener,WH04,Chennai East,2024-07-25,2024-08-12,386,8.59,3316.12,Delivered,18
+PO1177,V001,TechParts Ltd,P007,Glass Panels,Raw Material,WH01,Mumbai Central,2024-01-28,2024-02-05,315,72.93,22971.91,Pending,8
+PO1178,V003,QuickStock Inc,P007,Glass Panels,Raw Material,WH03,Bangalore South,2024-11-16,2024-12-01,439,68.27,29972.36,Delivered,15
+PO1179,V006,EastTrade Corp,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,2024-03-08,2024-03-22,274,102.24,28012.69,Delivered,14
+PO1180,V007,NorthParts Ltd,P010,Electronic Sensors,Component,WH01,Mumbai Central,2024-01-15,2024-01-24,413,419.25,173151.92,Delivered,9
+PO1181,V001,TechParts Ltd,P002,Copper Wire,Raw Material,WH01,Mumbai Central,2024-10-09,2024-10-20,97,113.39,10999.1,Cancelled,11
+PO1182,V005,SwiftVendors,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,2024-02-28,2024-03-09,110,46.33,5096.23,Delivered,10
+PO1183,V002,GlobalSupply Co,P008,Bolt Sets,Fastener,WH03,Bangalore South,2024-05-29,2024-06-14,262,8.54,2236.32,In Transit,16
+PO1184,V007,NorthParts Ltd,P001,Steel Rods,Raw Material,WH03,Bangalore South,2024-05-04,2024-05-17,332,78.96,26214.36,Delivered,13
+PO1185,V004,PrimeMaterials,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,2024-11-02,2024-11-22,492,86.83,42718.58,Pending,20
+PO1186,V007,NorthParts Ltd,P008,Bolt Sets,Fastener,WH01,Mumbai Central,2024-07-31,2024-08-11,453,8.01,3629.61,Cancelled,11
+PO1187,V006,EastTrade Corp,P006,Circuit Boards,Component,WH04,Chennai East,2024-05-24,2024-06-07,478,345.91,165345.82,In Transit,14
+PO1188,V008,SouthSupply Co,P003,Plastic Sheets,Raw Material,WH04,Chennai East,2024-09-07,2024-09-22,278,45.35,12606.53,Delivered,15
+PO1189,V008,SouthSupply Co,P004,Rubber Gaskets,Component,WH02,Delhi North,2024-10-09,2024-10-28,283,13.04,3689.99,Cancelled,19
+PO1190,V002,GlobalSupply Co,P010,Electronic Sensors,Component,WH03,Bangalore South,2024-12-23,2025-01-07,342,439.47,150297.84,Cancelled,15
+PO1191,V002,GlobalSupply Co,P008,Bolt Sets,Fastener,WH03,Bangalore South,2024-07-29,2024-08-10,212,8.39,1779.0,Pending,12
+PO1192,V006,EastTrade Corp,P009,Hydraulic Pipes,Component,WH02,Delhi North,2024-07-14,2024-07-30,389,190.53,74114.68,Pending,16
+PO1193,V002,GlobalSupply Co,P003,Plastic Sheets,Raw Material,WH02,Delhi North,2024-03-18,2024-04-06,68,41.64,2831.26,In Transit,19
+PO1194,V001,TechParts Ltd,P001,Steel Rods,Raw Material,WH04,Chennai East,2024-06-18,2024-06-24,497,90.87,45160.24,Delivered,6
+PO1195,V006,EastTrade Corp,P004,Rubber Gaskets,Component,WH01,Mumbai Central,2024-08-21,2024-08-31,419,11.15,4670.16,Cancelled,10
+PO1196,V005,SwiftVendors,P002,Copper Wire,Raw Material,WH03,Bangalore South,2024-03-20,2024-03-24,290,126.76,36759.42,Delivered,4
+PO1197,V005,SwiftVendors,P010,Electronic Sensors,Component,WH03,Bangalore South,2024-11-15,2024-11-24,382,412.23,157471.24,Delivered,9
+PO1198,V002,GlobalSupply Co,P004,Rubber Gaskets,Component,WH04,Chennai East,2024-12-11,2024-12-29,212,12.3,2608.52,Cancelled,18
+PO1199,V002,GlobalSupply Co,P008,Bolt Sets,Fastener,WH04,Chennai East,2024-09-06,2024-09-18,366,7.31,2675.27,Delivered,12
+PO1200,V008,SouthSupply Co,P008,Bolt Sets,Fastener,WH03,Bangalore South,2024-05-27,2024-06-12,432,7.34,3172.87,In Transit,16
+PO1201,V004,PrimeMaterials,P005,Aluminum Sheets,Raw Material,WH04,Chennai East,2024-11-20,2024-12-09,277,88.66,24559.08,Delivered,19
+PO1202,V001,TechParts Ltd,P010,Electronic Sensors,Component,WH04,Chennai East,2024-01-15,2024-01-20,216,476.65,102957.03,Delivered,5
+PO1203,V002,GlobalSupply Co,P009,Hydraulic Pipes,Component,WH02,Delhi North,2024-07-10,2024-07-28,124,170.79,21178.1,Delivered,18
+PO1204,V008,SouthSupply Co,P005,Aluminum Sheets,Raw Material,WH04,Chennai East,2024-12-15,2024-12-30,137,88.83,12169.21,Delivered,15
+PO1205,V005,SwiftVendors,P006,Circuit Boards,Component,WH04,Chennai East,2024-07-14,2024-07-20,304,368.07,111894.0,Delivered,6
+PO1206,V005,SwiftVendors,P009,Hydraulic Pipes,Component,WH03,Bangalore South,2024-08-24,2024-08-31,285,171.19,48789.65,Delivered,7
+PO1207,V005,SwiftVendors,P004,Rubber Gaskets,Component,WH03,Bangalore South,2024-08-26,2024-09-02,396,12.11,4796.29,Delivered,7
+PO1208,V006,EastTrade Corp,P008,Bolt Sets,Fastener,WH01,Mumbai Central,2024-06-25,2024-07-09,377,8.74,3294.7,Pending,14
+PO1209,V002,GlobalSupply Co,P009,Hydraulic Pipes,Component,WH01,Mumbai Central,2024-08-21,2024-09-06,151,197.98,29894.59,Cancelled,16
+PO1210,V007,NorthParts Ltd,P002,Copper Wire,Raw Material,WH04,Chennai East,2024-02-24,2024-03-04,245,121.73,29822.91,Delivered,9
+PO1211,V007,NorthParts Ltd,P009,Hydraulic Pipes,Component,WH02,Delhi North,2024-12-24,2025-01-03,61,197.21,12029.57,Pending,10
+PO1212,V002,GlobalSupply Co,P009,Hydraulic Pipes,Component,WH02,Delhi North,2024-05-20,2024-06-01,339,193.14,65475.28,Pending,12
+PO1213,V003,QuickStock Inc,P009,Hydraulic Pipes,Component,WH01,Mumbai Central,2024-01-26,2024-02-10,476,194.55,92605.61,Delivered,15
+PO1214,V002,GlobalSupply Co,P004,Rubber Gaskets,Component,WH01,Mumbai Central,2024-04-27,2024-05-14,162,12.33,1997.12,Delivered,17
+PO1215,V002,GlobalSupply Co,P002,Copper Wire,Raw Material,WH04,Chennai East,2024-12-13,2024-12-27,371,110.33,40933.15,Delivered,14
+PO1216,V004,PrimeMaterials,P009,Hydraulic Pipes,Component,WH03,Bangalore South,2024-01-21,2024-02-12,453,177.87,80574.94,Delivered,22
+PO1217,V006,EastTrade Corp,P002,Copper Wire,Raw Material,WH02,Delhi North,2024-03-08,2024-03-19,201,115.84,23284.09,Delivered,11
+PO1218,V006,EastTrade Corp,P006,Circuit Boards,Component,WH03,Bangalore South,2024-04-12,2024-04-24,452,342.68,154891.24,In Transit,12
+PO1219,V004,PrimeMaterials,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,2024-09-28,2024-10-20,475,88.63,42097.51,In Transit,22
+PO1220,V006,EastTrade Corp,P004,Rubber Gaskets,Component,WH02,Delhi North,2024-09-03,2024-09-17,432,12.89,5568.03,Cancelled,14
+PO1221,V002,GlobalSupply Co,P010,Electronic Sensors,Component,WH01,Mumbai Central,2024-08-27,2024-09-09,122,472.87,57690.58,Delivered,13
+PO1222,V001,TechParts Ltd,P010,Electronic Sensors,Component,WH01,Mumbai Central,2024-12-12,2024-12-23,483,477.41,230590.42,Delivered,11
+PO1223,V003,QuickStock Inc,P004,Rubber Gaskets,Component,WH01,Mumbai Central,2024-07-21,2024-07-29,185,12.09,2236.24,Delivered,8
+PO1224,V003,QuickStock Inc,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,2024-12-10,2024-12-22,349,92.74,32366.08,Delivered,12
+PO1225,V004,PrimeMaterials,P009,Hydraulic Pipes,Component,WH04,Chennai East,2024-07-09,2024-07-28,395,170.42,67314.95,Delivered,19
+PO1226,V002,GlobalSupply Co,P002,Copper Wire,Raw Material,WH03,Bangalore South,2024-10-14,2024-10-31,362,113.31,41019.24,Delivered,17
+PO1227,V002,GlobalSupply Co,P009,Hydraulic Pipes,Component,WH04,Chennai East,2024-08-25,2024-09-10,382,176.7,67498.88,Delivered,16
+PO1228,V005,SwiftVendors,P009,Hydraulic Pipes,Component,WH01,Mumbai Central,2024-01-20,2024-01-27,302,166.18,50186.46,Delivered,7
+PO1229,V001,TechParts Ltd,P002,Copper Wire,Raw Material,WH01,Mumbai Central,2024-10-02,2024-10-09,248,118.89,29484.09,Pending,7
+PO1230,V007,NorthParts Ltd,P003,Plastic Sheets,Raw Material,WH02,Delhi North,2024-12-22,2025-01-03,350,47.18,16513.15,Delivered,12
+PO1231,V002,GlobalSupply Co,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,2024-07-31,2024-08-13,476,94.8,45123.65,Delivered,13
+PO1232,V005,SwiftVendors,P008,Bolt Sets,Fastener,WH01,Mumbai Central,2024-05-23,2024-05-26,403,7.79,3140.52,Delivered,3
+PO1233,V002,GlobalSupply Co,P007,Glass Panels,Raw Material,WH02,Delhi North,2024-04-30,2024-05-17,100,82.21,8221.39,Delivered,17
+PO1234,V007,NorthParts Ltd,P006,Circuit Boards,Component,WH03,Bangalore South,2024-11-26,2024-12-07,81,333.07,26978.95,Delivered,11
+PO1235,V005,SwiftVendors,P008,Bolt Sets,Fastener,WH02,Delhi North,2024-03-03,2024-03-13,96,8.26,793.0,Delivered,10
+PO1236,V008,SouthSupply Co,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,2024-11-01,2024-11-14,75,100.45,7533.68,Delivered,13
+PO1237,V005,SwiftVendors,P008,Bolt Sets,Fastener,WH01,Mumbai Central,2024-03-05,2024-03-11,85,8.53,724.86,Delivered,6
+PO1238,V004,PrimeMaterials,P002,Copper Wire,Raw Material,WH02,Delhi North,2024-10-27,2024-11-17,466,128.87,60054.67,Delivered,21
+PO1239,V007,NorthParts Ltd,P006,Circuit Boards,Component,WH03,Bangalore South,2024-03-16,2024-03-22,191,364.37,69594.98,Delivered,6
+PO1240,V001,TechParts Ltd,P008,Bolt Sets,Fastener,WH04,Chennai East,2024-03-07,2024-03-16,458,7.48,3425.47,Pending,9
+PO1241,V002,GlobalSupply Co,P003,Plastic Sheets,Raw Material,WH03,Bangalore South,2024-01-14,2024-01-28,57,43.72,2492.28,Pending,14
+PO1242,V007,NorthParts Ltd,P009,Hydraulic Pipes,Component,WH02,Delhi North,2024-10-28,2024-11-08,58,168.27,9759.83,Delivered,11
+PO1243,V007,NorthParts Ltd,P010,Electronic Sensors,Component,WH02,Delhi North,2024-08-03,2024-08-10,431,410.72,177020.42,Delivered,7
+PO1244,V008,SouthSupply Co,P008,Bolt Sets,Fastener,WH03,Bangalore South,2024-07-04,2024-07-18,281,8.01,2249.73,In Transit,14
+PO1245,V006,EastTrade Corp,P003,Plastic Sheets,Raw Material,WH04,Chennai East,2024-01-23,2024-02-06,284,46.29,13146.38,Delivered,14
+PO1246,V007,NorthParts Ltd,P001,Steel Rods,Raw Material,WH01,Mumbai Central,2024-09-02,2024-09-14,268,88.16,23627.86,Delivered,12
+PO1247,V006,EastTrade Corp,P006,Circuit Boards,Component,WH01,Mumbai Central,2024-08-15,2024-08-26,91,327.9,29839.23,Delivered,11
+PO1248,V006,EastTrade Corp,P009,Hydraulic Pipes,Component,WH04,Chennai East,2024-03-05,2024-03-19,369,184.79,68187.79,Delivered,14
+PO1249,V004,PrimeMaterials,P004,Rubber Gaskets,Component,WH04,Chennai East,2024-06-15,2024-07-09,355,12.07,4286.03,Delivered,24
+PO1250,V002,GlobalSupply Co,P009,Hydraulic Pipes,Component,WH03,Bangalore South,2024-11-05,2024-11-23,100,190.55,19055.15,Delivered,18
+PO1251,V005,SwiftVendors,P007,Glass Panels,Raw Material,WH04,Chennai East,2024-12-01,2024-12-07,270,74.27,20053.8,Delivered,6
+PO1252,V006,EastTrade Corp,P002,Copper Wire,Raw Material,WH01,Mumbai Central,2024-06-22,2024-07-09,254,117.98,29967.87,Delivered,17
+PO1253,V005,SwiftVendors,P010,Electronic Sensors,Component,WH01,Mumbai Central,2024-08-06,2024-08-14,390,427.94,166896.63,In Transit,8
+PO1254,V008,SouthSupply Co,P010,Electronic Sensors,Component,WH01,Mumbai Central,2024-12-17,2025-01-06,84,413.21,34709.66,Delivered,20
+PO1255,V008,SouthSupply Co,P009,Hydraulic Pipes,Component,WH02,Delhi North,2024-08-09,2024-08-23,431,188.6,81285.16,Cancelled,14
+PO1256,V006,EastTrade Corp,P001,Steel Rods,Raw Material,WH04,Chennai East,2024-10-11,2024-10-21,350,92.76,32466.92,Delivered,10
+PO1257,V004,PrimeMaterials,P010,Electronic Sensors,Component,WH02,Delhi North,2024-12-09,2024-12-28,260,436.82,113574.2,Pending,19
+PO1258,V003,QuickStock Inc,P010,Electronic Sensors,Component,WH04,Chennai East,2024-08-04,2024-08-12,197,459.04,90430.27,Delivered,8
+PO1259,V003,QuickStock Inc,P008,Bolt Sets,Fastener,WH04,Chennai East,2024-10-22,2024-11-02,129,8.25,1064.35,Delivered,11
+PO1260,V003,QuickStock Inc,P007,Glass Panels,Raw Material,WH02,Delhi North,2024-02-25,2024-03-09,482,75.84,36556.8,Delivered,13
+PO1261,V005,SwiftVendors,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,2024-05-22,2024-05-28,463,93.65,43361.4,Delivered,6
+PO1262,V005,SwiftVendors,P004,Rubber Gaskets,Component,WH04,Chennai East,2024-11-14,2024-11-17,361,13.03,4703.76,Cancelled,3
+PO1263,V007,NorthParts Ltd,P009,Hydraulic Pipes,Component,WH04,Chennai East,2024-05-16,2024-05-22,142,171.84,24400.96,Pending,6
+PO1264,V006,EastTrade Corp,P002,Copper Wire,Raw Material,WH04,Chennai East,2024-06-22,2024-07-07,53,112.35,5954.75,Delivered,15
+PO1265,V003,QuickStock Inc,P007,Glass Panels,Raw Material,WH01,Mumbai Central,2024-12-02,2024-12-16,85,69.63,5918.39,Delivered,14
+PO1266,V006,EastTrade Corp,P006,Circuit Boards,Component,WH02,Delhi North,2024-01-16,2024-01-27,432,342.07,147775.46,Delivered,11
+PO1267,V007,NorthParts Ltd,P007,Glass Panels,Raw Material,WH01,Mumbai Central,2024-08-20,2024-08-31,130,73.05,9496.6,Pending,11
+PO1268,V004,PrimeMaterials,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,2024-10-17,2024-11-05,76,88.46,6722.66,Pending,19
+PO1269,V004,PrimeMaterials,P010,Electronic Sensors,Component,WH04,Chennai East,2024-01-26,2024-02-14,189,444.88,84082.35,Delivered,19
+PO1270,V001,TechParts Ltd,P001,Steel Rods,Raw Material,WH01,Mumbai Central,2024-11-06,2024-11-18,262,81.14,21259.69,Pending,12
+PO1271,V006,EastTrade Corp,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,2024-02-28,2024-03-14,270,87.61,23653.86,Pending,15
+PO1272,V002,GlobalSupply Co,P008,Bolt Sets,Fastener,WH02,Delhi North,2024-10-30,2024-11-18,319,8.27,2637.3,Delivered,19
+PO1273,V005,SwiftVendors,P006,Circuit Boards,Component,WH01,Mumbai Central,2024-07-21,2024-07-24,53,319.9,16954.74,In Transit,3
+PO1274,V006,EastTrade Corp,P004,Rubber Gaskets,Component,WH01,Mumbai Central,2024-03-11,2024-03-25,198,11.59,2294.32,Delivered,14
+PO1275,V004,PrimeMaterials,P002,Copper Wire,Raw Material,WH04,Chennai East,2024-08-08,2024-08-28,116,117.12,13586.5,Pending,20
+PO1276,V007,NorthParts Ltd,P003,Plastic Sheets,Raw Material,WH04,Chennai East,2024-09-13,2024-09-24,86,44.07,3790.33,Pending,11
+PO1277,V005,SwiftVendors,P001,Steel Rods,Raw Material,WH02,Delhi North,2024-08-11,2024-08-14,285,92.16,26265.53,Cancelled,3
+PO1278,V005,SwiftVendors,P010,Electronic Sensors,Component,WH03,Bangalore South,2024-10-21,2024-10-30,343,441.4,151399.53,Delivered,9
+PO1279,V002,GlobalSupply Co,P004,Rubber Gaskets,Component,WH04,Chennai East,2024-05-28,2024-06-10,257,10.85,2788.46,Delivered,13
+PO1280,V004,PrimeMaterials,P001,Steel Rods,Raw Material,WH03,Bangalore South,2024-11-12,2024-12-07,475,88.22,41906.1,Delivered,25
+PO1281,V008,SouthSupply Co,P008,Bolt Sets,Fastener,WH01,Mumbai Central,2024-08-11,2024-08-25,174,7.9,1374.09,Delivered,14
+PO1282,V004,PrimeMaterials,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,2024-02-10,2024-03-05,495,91.4,45240.63,Delivered,24
+PO1283,V003,QuickStock Inc,P007,Glass Panels,Raw Material,WH01,Mumbai Central,2024-06-19,2024-06-29,89,75.16,6689.0,Delivered,10
+PO1284,V001,TechParts Ltd,P006,Circuit Boards,Component,WH03,Bangalore South,2024-09-18,2024-09-26,447,329.76,147401.61,Pending,8
+PO1285,V006,EastTrade Corp,P002,Copper Wire,Raw Material,WH03,Bangalore South,2024-11-26,2024-12-08,170,110.47,18779.44,Delivered,12
+PO1286,V007,NorthParts Ltd,P003,Plastic Sheets,Raw Material,WH04,Chennai East,2024-03-29,2024-04-06,439,47.33,20778.91,Delivered,8
+PO1287,V006,EastTrade Corp,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,2024-11-17,2024-12-04,287,99.83,28652.49,Pending,17
+PO1288,V005,SwiftVendors,P010,Electronic Sensors,Component,WH01,Mumbai Central,2024-08-17,2024-08-25,492,492.39,242254.69,Delivered,8
+PO1289,V008,SouthSupply Co,P003,Plastic Sheets,Raw Material,WH02,Delhi North,2024-08-13,2024-08-27,290,44.48,12899.16,Delivered,14
+PO1290,V002,GlobalSupply Co,P003,Plastic Sheets,Raw Material,WH02,Delhi North,2024-05-20,2024-06-01,230,45.07,10365.19,Delivered,12
+PO1291,V004,PrimeMaterials,P002,Copper Wire,Raw Material,WH04,Chennai East,2024-08-19,2024-09-06,79,116.85,9231.13,Delivered,18
+PO1292,V001,TechParts Ltd,P008,Bolt Sets,Fastener,WH01,Mumbai Central,2024-11-26,2024-12-02,364,8.15,2966.79,Delivered,6
+PO1293,V007,NorthParts Ltd,P004,Rubber Gaskets,Component,WH02,Delhi North,2024-10-24,2024-10-30,280,12.98,3634.88,Delivered,6
+PO1294,V004,PrimeMaterials,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,2024-04-06,2024-04-29,359,94.54,33938.77,Delivered,23
+PO1295,V003,QuickStock Inc,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,2024-02-01,2024-02-16,102,100.91,10292.65,Cancelled,15
+PO1296,V002,GlobalSupply Co,P004,Rubber Gaskets,Component,WH04,Chennai East,2024-02-13,2024-02-27,70,11.39,797.62,Delivered,14
+PO1297,V005,SwiftVendors,P007,Glass Panels,Raw Material,WH03,Bangalore South,2024-08-12,2024-08-17,236,73.09,17249.9,Delivered,5
+PO1298,V003,QuickStock Inc,P010,Electronic Sensors,Component,WH03,Bangalore South,2024-07-28,2024-08-10,397,458.81,182147.46,Pending,13
+PO1299,V007,NorthParts Ltd,P006,Circuit Boards,Component,WH03,Bangalore South,2024-11-27,2024-12-08,83,328.42,27258.77,Delivered,11

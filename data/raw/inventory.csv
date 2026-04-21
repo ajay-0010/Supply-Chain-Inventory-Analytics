@@ -1,0 +1,481 @@
+snapshot_month,product_id,product_name,category,warehouse_id,warehouse_name,stock_level,reorder_point,max_stock,below_reorder,unit_price,stock_value
+2024-01,P001,Steel Rods,Raw Material,WH01,Mumbai Central,791,500,2000,0,85,67235.0
+2024-01,P001,Steel Rods,Raw Material,WH02,Delhi North,581,500,2000,0,85,49385.0
+2024-01,P001,Steel Rods,Raw Material,WH03,Bangalore South,516,500,2000,0,85,43860.0
+2024-01,P001,Steel Rods,Raw Material,WH04,Chennai East,1482,500,2000,0,85,125970.0
+2024-01,P002,Copper Wire,Raw Material,WH01,Mumbai Central,307,300,1200,0,120,36840.0
+2024-01,P002,Copper Wire,Raw Material,WH02,Delhi North,682,300,1200,0,120,81840.0
+2024-01,P002,Copper Wire,Raw Material,WH03,Bangalore South,166,300,1200,1,120,19920.0
+2024-01,P002,Copper Wire,Raw Material,WH04,Chennai East,1193,300,1200,0,120,143160.0
+2024-01,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,679,200,800,0,45,30555.0
+2024-01,P003,Plastic Sheets,Raw Material,WH02,Delhi North,144,200,800,1,45,6480.0
+2024-01,P003,Plastic Sheets,Raw Material,WH03,Bangalore South,358,200,800,0,45,16110.0
+2024-01,P003,Plastic Sheets,Raw Material,WH04,Chennai East,317,200,800,0,45,14265.0
+2024-01,P004,Rubber Gaskets,Component,WH01,Mumbai Central,3963,1000,4000,0,12,47556.0
+2024-01,P004,Rubber Gaskets,Component,WH02,Delhi North,2687,1000,4000,0,12,32244.0
+2024-01,P004,Rubber Gaskets,Component,WH03,Bangalore South,2860,1000,4000,0,12,34320.0
+2024-01,P004,Rubber Gaskets,Component,WH04,Chennai East,2712,1000,4000,0,12,32544.0
+2024-01,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,802,400,1600,0,95,76190.0
+2024-01,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,264,400,1600,1,95,25080.0
+2024-01,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,1218,400,1600,0,95,115710.0
+2024-01,P005,Aluminum Sheets,Raw Material,WH04,Chennai East,1451,400,1600,0,95,137845.0
+2024-01,P006,Circuit Boards,Component,WH01,Mumbai Central,86,150,600,1,340,29240.0
+2024-01,P006,Circuit Boards,Component,WH02,Delhi North,317,150,600,0,340,107780.0
+2024-01,P006,Circuit Boards,Component,WH03,Bangalore South,572,150,600,0,340,194480.0
+2024-01,P006,Circuit Boards,Component,WH04,Chennai East,385,150,600,0,340,130900.0
+2024-01,P007,Glass Panels,Raw Material,WH01,Mumbai Central,658,250,1000,0,75,49350.0
+2024-01,P007,Glass Panels,Raw Material,WH02,Delhi North,810,250,1000,0,75,60750.0
+2024-01,P007,Glass Panels,Raw Material,WH03,Bangalore South,336,250,1000,0,75,25200.0
+2024-01,P007,Glass Panels,Raw Material,WH04,Chennai East,832,250,1000,0,75,62400.0
+2024-01,P008,Bolt Sets,Fastener,WH01,Mumbai Central,1046,2000,8000,1,8,8368.0
+2024-01,P008,Bolt Sets,Fastener,WH02,Delhi North,5489,2000,8000,0,8,43912.0
+2024-01,P008,Bolt Sets,Fastener,WH03,Bangalore South,5757,2000,8000,0,8,46056.0
+2024-01,P008,Bolt Sets,Fastener,WH04,Chennai East,6790,2000,8000,0,8,54320.0
+2024-01,P009,Hydraulic Pipes,Component,WH01,Mumbai Central,378,100,400,0,180,68040.0
+2024-01,P009,Hydraulic Pipes,Component,WH02,Delhi North,350,100,400,0,180,63000.0
+2024-01,P009,Hydraulic Pipes,Component,WH03,Bangalore South,269,100,400,0,180,48420.0
+2024-01,P009,Hydraulic Pipes,Component,WH04,Chennai East,47,100,400,1,180,8460.0
+2024-01,P010,Electronic Sensors,Component,WH01,Mumbai Central,661,200,800,0,450,297450.0
+2024-01,P010,Electronic Sensors,Component,WH02,Delhi North,686,200,800,0,450,308700.0
+2024-01,P010,Electronic Sensors,Component,WH03,Bangalore South,433,200,800,0,450,194850.0
+2024-01,P010,Electronic Sensors,Component,WH04,Chennai East,520,200,800,0,450,234000.0
+2024-02,P001,Steel Rods,Raw Material,WH01,Mumbai Central,741,500,2000,0,85,62985.0
+2024-02,P001,Steel Rods,Raw Material,WH02,Delhi North,37,500,2000,1,85,3145.0
+2024-02,P001,Steel Rods,Raw Material,WH03,Bangalore South,742,500,2000,0,85,63070.0
+2024-02,P001,Steel Rods,Raw Material,WH04,Chennai East,632,500,2000,0,85,53720.0
+2024-02,P002,Copper Wire,Raw Material,WH01,Mumbai Central,369,300,1200,0,120,44280.0
+2024-02,P002,Copper Wire,Raw Material,WH02,Delhi North,438,300,1200,0,120,52560.0
+2024-02,P002,Copper Wire,Raw Material,WH03,Bangalore South,699,300,1200,0,120,83880.0
+2024-02,P002,Copper Wire,Raw Material,WH04,Chennai East,995,300,1200,0,120,119400.0
+2024-02,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,196,200,800,1,45,8820.0
+2024-02,P003,Plastic Sheets,Raw Material,WH02,Delhi North,231,200,800,0,45,10395.0
+2024-02,P003,Plastic Sheets,Raw Material,WH03,Bangalore South,140,200,800,1,45,6300.0
+2024-02,P003,Plastic Sheets,Raw Material,WH04,Chennai East,158,200,800,1,45,7110.0
+2024-02,P004,Rubber Gaskets,Component,WH01,Mumbai Central,316,1000,4000,1,12,3792.0
+2024-02,P004,Rubber Gaskets,Component,WH02,Delhi North,1211,1000,4000,0,12,14532.0
+2024-02,P004,Rubber Gaskets,Component,WH03,Bangalore South,3458,1000,4000,0,12,41496.0
+2024-02,P004,Rubber Gaskets,Component,WH04,Chennai East,3228,1000,4000,0,12,38736.0
+2024-02,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,207,400,1600,1,95,19665.0
+2024-02,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,1039,400,1600,0,95,98705.0
+2024-02,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,1578,400,1600,0,95,149910.0
+2024-02,P005,Aluminum Sheets,Raw Material,WH04,Chennai East,1105,400,1600,0,95,104975.0
+2024-02,P006,Circuit Boards,Component,WH01,Mumbai Central,539,150,600,0,340,183260.0
+2024-02,P006,Circuit Boards,Component,WH02,Delhi North,38,150,600,1,340,12920.0
+2024-02,P006,Circuit Boards,Component,WH03,Bangalore South,344,150,600,0,340,116960.0
+2024-02,P006,Circuit Boards,Component,WH04,Chennai East,134,150,600,1,340,45560.0
+2024-02,P007,Glass Panels,Raw Material,WH01,Mumbai Central,611,250,1000,0,75,45825.0
+2024-02,P007,Glass Panels,Raw Material,WH02,Delhi North,385,250,1000,0,75,28875.0
+2024-02,P007,Glass Panels,Raw Material,WH03,Bangalore South,157,250,1000,1,75,11775.0
+2024-02,P007,Glass Panels,Raw Material,WH04,Chennai East,166,250,1000,1,75,12450.0
+2024-02,P008,Bolt Sets,Fastener,WH01,Mumbai Central,1481,2000,8000,1,8,11848.0
+2024-02,P008,Bolt Sets,Fastener,WH02,Delhi North,6810,2000,8000,0,8,54480.0
+2024-02,P008,Bolt Sets,Fastener,WH03,Bangalore South,5675,2000,8000,0,8,45400.0
+2024-02,P008,Bolt Sets,Fastener,WH04,Chennai East,6316,2000,8000,0,8,50528.0
+2024-02,P009,Hydraulic Pipes,Component,WH01,Mumbai Central,319,100,400,0,180,57420.0
+2024-02,P009,Hydraulic Pipes,Component,WH02,Delhi North,84,100,400,1,180,15120.0
+2024-02,P009,Hydraulic Pipes,Component,WH03,Bangalore South,369,100,400,0,180,66420.0
+2024-02,P009,Hydraulic Pipes,Component,WH04,Chennai East,224,100,400,0,180,40320.0
+2024-02,P010,Electronic Sensors,Component,WH01,Mumbai Central,44,200,800,1,450,19800.0
+2024-02,P010,Electronic Sensors,Component,WH02,Delhi North,420,200,800,0,450,189000.0
+2024-02,P010,Electronic Sensors,Component,WH03,Bangalore South,373,200,800,0,450,167850.0
+2024-02,P010,Electronic Sensors,Component,WH04,Chennai East,692,200,800,0,450,311400.0
+2024-03,P001,Steel Rods,Raw Material,WH01,Mumbai Central,1473,500,2000,0,85,125205.0
+2024-03,P001,Steel Rods,Raw Material,WH02,Delhi North,486,500,2000,1,85,41310.0
+2024-03,P001,Steel Rods,Raw Material,WH03,Bangalore South,1985,500,2000,0,85,168725.0
+2024-03,P001,Steel Rods,Raw Material,WH04,Chennai East,909,500,2000,0,85,77265.0
+2024-03,P002,Copper Wire,Raw Material,WH01,Mumbai Central,583,300,1200,0,120,69960.0
+2024-03,P002,Copper Wire,Raw Material,WH02,Delhi North,919,300,1200,0,120,110280.0
+2024-03,P002,Copper Wire,Raw Material,WH03,Bangalore South,479,300,1200,0,120,57480.0
+2024-03,P002,Copper Wire,Raw Material,WH04,Chennai East,1093,300,1200,0,120,131160.0
+2024-03,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,244,200,800,0,45,10980.0
+2024-03,P003,Plastic Sheets,Raw Material,WH02,Delhi North,316,200,800,0,45,14220.0
+2024-03,P003,Plastic Sheets,Raw Material,WH03,Bangalore South,480,200,800,0,45,21600.0
+2024-03,P003,Plastic Sheets,Raw Material,WH04,Chennai East,198,200,800,1,45,8910.0
+2024-03,P004,Rubber Gaskets,Component,WH01,Mumbai Central,1506,1000,4000,0,12,18072.0
+2024-03,P004,Rubber Gaskets,Component,WH02,Delhi North,2778,1000,4000,0,12,33336.0
+2024-03,P004,Rubber Gaskets,Component,WH03,Bangalore South,3879,1000,4000,0,12,46548.0
+2024-03,P004,Rubber Gaskets,Component,WH04,Chennai East,2336,1000,4000,0,12,28032.0
+2024-03,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,902,400,1600,0,95,85690.0
+2024-03,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,945,400,1600,0,95,89775.0
+2024-03,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,1575,400,1600,0,95,149625.0
+2024-03,P005,Aluminum Sheets,Raw Material,WH04,Chennai East,577,400,1600,0,95,54815.0
+2024-03,P006,Circuit Boards,Component,WH01,Mumbai Central,391,150,600,0,340,132940.0
+2024-03,P006,Circuit Boards,Component,WH02,Delhi North,514,150,600,0,340,174760.0
+2024-03,P006,Circuit Boards,Component,WH03,Bangalore South,540,150,600,0,340,183600.0
+2024-03,P006,Circuit Boards,Component,WH04,Chennai East,428,150,600,0,340,145520.0
+2024-03,P007,Glass Panels,Raw Material,WH01,Mumbai Central,989,250,1000,0,75,74175.0
+2024-03,P007,Glass Panels,Raw Material,WH02,Delhi North,165,250,1000,1,75,12375.0
+2024-03,P007,Glass Panels,Raw Material,WH03,Bangalore South,836,250,1000,0,75,62700.0
+2024-03,P007,Glass Panels,Raw Material,WH04,Chennai East,204,250,1000,1,75,15300.0
+2024-03,P008,Bolt Sets,Fastener,WH01,Mumbai Central,6563,2000,8000,0,8,52504.0
+2024-03,P008,Bolt Sets,Fastener,WH02,Delhi North,4953,2000,8000,0,8,39624.0
+2024-03,P008,Bolt Sets,Fastener,WH03,Bangalore South,1133,2000,8000,1,8,9064.0
+2024-03,P008,Bolt Sets,Fastener,WH04,Chennai East,7151,2000,8000,0,8,57208.0
+2024-03,P009,Hydraulic Pipes,Component,WH01,Mumbai Central,128,100,400,0,180,23040.0
+2024-03,P009,Hydraulic Pipes,Component,WH02,Delhi North,26,100,400,1,180,4680.0
+2024-03,P009,Hydraulic Pipes,Component,WH03,Bangalore South,328,100,400,0,180,59040.0
+2024-03,P009,Hydraulic Pipes,Component,WH04,Chennai East,246,100,400,0,180,44280.0
+2024-03,P010,Electronic Sensors,Component,WH01,Mumbai Central,380,200,800,0,450,171000.0
+2024-03,P010,Electronic Sensors,Component,WH02,Delhi North,567,200,800,0,450,255150.0
+2024-03,P010,Electronic Sensors,Component,WH03,Bangalore South,105,200,800,1,450,47250.0
+2024-03,P010,Electronic Sensors,Component,WH04,Chennai East,728,200,800,0,450,327600.0
+2024-04,P001,Steel Rods,Raw Material,WH01,Mumbai Central,1732,500,2000,0,85,147220.0
+2024-04,P001,Steel Rods,Raw Material,WH02,Delhi North,1056,500,2000,0,85,89760.0
+2024-04,P001,Steel Rods,Raw Material,WH03,Bangalore South,1743,500,2000,0,85,148155.0
+2024-04,P001,Steel Rods,Raw Material,WH04,Chennai East,255,500,2000,1,85,21675.0
+2024-04,P002,Copper Wire,Raw Material,WH01,Mumbai Central,583,300,1200,0,120,69960.0
+2024-04,P002,Copper Wire,Raw Material,WH02,Delhi North,171,300,1200,1,120,20520.0
+2024-04,P002,Copper Wire,Raw Material,WH03,Bangalore South,328,300,1200,0,120,39360.0
+2024-04,P002,Copper Wire,Raw Material,WH04,Chennai East,558,300,1200,0,120,66960.0
+2024-04,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,460,200,800,0,45,20700.0
+2024-04,P003,Plastic Sheets,Raw Material,WH02,Delhi North,525,200,800,0,45,23625.0
+2024-04,P003,Plastic Sheets,Raw Material,WH03,Bangalore South,150,200,800,1,45,6750.0
+2024-04,P003,Plastic Sheets,Raw Material,WH04,Chennai East,447,200,800,0,45,20115.0
+2024-04,P004,Rubber Gaskets,Component,WH01,Mumbai Central,375,1000,4000,1,12,4500.0
+2024-04,P004,Rubber Gaskets,Component,WH02,Delhi North,3876,1000,4000,0,12,46512.0
+2024-04,P004,Rubber Gaskets,Component,WH03,Bangalore South,3729,1000,4000,0,12,44748.0
+2024-04,P004,Rubber Gaskets,Component,WH04,Chennai East,909,1000,4000,1,12,10908.0
+2024-04,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,923,400,1600,0,95,87685.0
+2024-04,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,715,400,1600,0,95,67925.0
+2024-04,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,54,400,1600,1,95,5130.0
+2024-04,P005,Aluminum Sheets,Raw Material,WH04,Chennai East,849,400,1600,0,95,80655.0
+2024-04,P006,Circuit Boards,Component,WH01,Mumbai Central,54,150,600,1,340,18360.0
+2024-04,P006,Circuit Boards,Component,WH02,Delhi North,405,150,600,0,340,137700.0
+2024-04,P006,Circuit Boards,Component,WH03,Bangalore South,514,150,600,0,340,174760.0
+2024-04,P006,Circuit Boards,Component,WH04,Chennai East,382,150,600,0,340,129880.0
+2024-04,P007,Glass Panels,Raw Material,WH01,Mumbai Central,241,250,1000,1,75,18075.0
+2024-04,P007,Glass Panels,Raw Material,WH02,Delhi North,395,250,1000,0,75,29625.0
+2024-04,P007,Glass Panels,Raw Material,WH03,Bangalore South,83,250,1000,1,75,6225.0
+2024-04,P007,Glass Panels,Raw Material,WH04,Chennai East,383,250,1000,0,75,28725.0
+2024-04,P008,Bolt Sets,Fastener,WH01,Mumbai Central,1839,2000,8000,1,8,14712.0
+2024-04,P008,Bolt Sets,Fastener,WH02,Delhi North,230,2000,8000,1,8,1840.0
+2024-04,P008,Bolt Sets,Fastener,WH03,Bangalore South,2610,2000,8000,0,8,20880.0
+2024-04,P008,Bolt Sets,Fastener,WH04,Chennai East,7625,2000,8000,0,8,61000.0
+2024-04,P009,Hydraulic Pipes,Component,WH01,Mumbai Central,50,100,400,1,180,9000.0
+2024-04,P009,Hydraulic Pipes,Component,WH02,Delhi North,365,100,400,0,180,65700.0
+2024-04,P009,Hydraulic Pipes,Component,WH03,Bangalore South,332,100,400,0,180,59760.0
+2024-04,P009,Hydraulic Pipes,Component,WH04,Chennai East,171,100,400,0,180,30780.0
+2024-04,P010,Electronic Sensors,Component,WH01,Mumbai Central,149,200,800,1,450,67050.0
+2024-04,P010,Electronic Sensors,Component,WH02,Delhi North,140,200,800,1,450,63000.0
+2024-04,P010,Electronic Sensors,Component,WH03,Bangalore South,39,200,800,1,450,17550.0
+2024-04,P010,Electronic Sensors,Component,WH04,Chennai East,293,200,800,0,450,131850.0
+2024-05,P001,Steel Rods,Raw Material,WH01,Mumbai Central,1878,500,2000,0,85,159630.0
+2024-05,P001,Steel Rods,Raw Material,WH02,Delhi North,1699,500,2000,0,85,144415.0
+2024-05,P001,Steel Rods,Raw Material,WH03,Bangalore South,967,500,2000,0,85,82195.0
+2024-05,P001,Steel Rods,Raw Material,WH04,Chennai East,1425,500,2000,0,85,121125.0
+2024-05,P002,Copper Wire,Raw Material,WH01,Mumbai Central,284,300,1200,1,120,34080.0
+2024-05,P002,Copper Wire,Raw Material,WH02,Delhi North,960,300,1200,0,120,115200.0
+2024-05,P002,Copper Wire,Raw Material,WH03,Bangalore South,918,300,1200,0,120,110160.0
+2024-05,P002,Copper Wire,Raw Material,WH04,Chennai East,10,300,1200,1,120,1200.0
+2024-05,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,81,200,800,1,45,3645.0
+2024-05,P003,Plastic Sheets,Raw Material,WH02,Delhi North,19,200,800,1,45,855.0
+2024-05,P003,Plastic Sheets,Raw Material,WH03,Bangalore South,262,200,800,0,45,11790.0
+2024-05,P003,Plastic Sheets,Raw Material,WH04,Chennai East,220,200,800,0,45,9900.0
+2024-05,P004,Rubber Gaskets,Component,WH01,Mumbai Central,3420,1000,4000,0,12,41040.0
+2024-05,P004,Rubber Gaskets,Component,WH02,Delhi North,612,1000,4000,1,12,7344.0
+2024-05,P004,Rubber Gaskets,Component,WH03,Bangalore South,2247,1000,4000,0,12,26964.0
+2024-05,P004,Rubber Gaskets,Component,WH04,Chennai East,3851,1000,4000,0,12,46212.0
+2024-05,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,1489,400,1600,0,95,141455.0
+2024-05,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,1246,400,1600,0,95,118370.0
+2024-05,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,1080,400,1600,0,95,102600.0
+2024-05,P005,Aluminum Sheets,Raw Material,WH04,Chennai East,866,400,1600,0,95,82270.0
+2024-05,P006,Circuit Boards,Component,WH01,Mumbai Central,113,150,600,1,340,38420.0
+2024-05,P006,Circuit Boards,Component,WH02,Delhi North,295,150,600,0,340,100300.0
+2024-05,P006,Circuit Boards,Component,WH03,Bangalore South,243,150,600,0,340,82620.0
+2024-05,P006,Circuit Boards,Component,WH04,Chennai East,308,150,600,0,340,104720.0
+2024-05,P007,Glass Panels,Raw Material,WH01,Mumbai Central,124,250,1000,1,75,9300.0
+2024-05,P007,Glass Panels,Raw Material,WH02,Delhi North,48,250,1000,1,75,3600.0
+2024-05,P007,Glass Panels,Raw Material,WH03,Bangalore South,244,250,1000,1,75,18300.0
+2024-05,P007,Glass Panels,Raw Material,WH04,Chennai East,429,250,1000,0,75,32175.0
+2024-05,P008,Bolt Sets,Fastener,WH01,Mumbai Central,5234,2000,8000,0,8,41872.0
+2024-05,P008,Bolt Sets,Fastener,WH02,Delhi North,6503,2000,8000,0,8,52024.0
+2024-05,P008,Bolt Sets,Fastener,WH03,Bangalore South,5102,2000,8000,0,8,40816.0
+2024-05,P008,Bolt Sets,Fastener,WH04,Chennai East,3744,2000,8000,0,8,29952.0
+2024-05,P009,Hydraulic Pipes,Component,WH01,Mumbai Central,32,100,400,1,180,5760.0
+2024-05,P009,Hydraulic Pipes,Component,WH02,Delhi North,56,100,400,1,180,10080.0
+2024-05,P009,Hydraulic Pipes,Component,WH03,Bangalore South,255,100,400,0,180,45900.0
+2024-05,P009,Hydraulic Pipes,Component,WH04,Chennai East,305,100,400,0,180,54900.0
+2024-05,P010,Electronic Sensors,Component,WH01,Mumbai Central,548,200,800,0,450,246600.0
+2024-05,P010,Electronic Sensors,Component,WH02,Delhi North,16,200,800,1,450,7200.0
+2024-05,P010,Electronic Sensors,Component,WH03,Bangalore South,647,200,800,0,450,291150.0
+2024-05,P010,Electronic Sensors,Component,WH04,Chennai East,527,200,800,0,450,237150.0
+2024-06,P001,Steel Rods,Raw Material,WH01,Mumbai Central,1177,500,2000,0,85,100045.0
+2024-06,P001,Steel Rods,Raw Material,WH02,Delhi North,495,500,2000,1,85,42075.0
+2024-06,P001,Steel Rods,Raw Material,WH03,Bangalore South,1471,500,2000,0,85,125035.0
+2024-06,P001,Steel Rods,Raw Material,WH04,Chennai East,294,500,2000,1,85,24990.0
+2024-06,P002,Copper Wire,Raw Material,WH01,Mumbai Central,596,300,1200,0,120,71520.0
+2024-06,P002,Copper Wire,Raw Material,WH02,Delhi North,879,300,1200,0,120,105480.0
+2024-06,P002,Copper Wire,Raw Material,WH03,Bangalore South,3,300,1200,1,120,360.0
+2024-06,P002,Copper Wire,Raw Material,WH04,Chennai East,722,300,1200,0,120,86640.0
+2024-06,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,246,200,800,0,45,11070.0
+2024-06,P003,Plastic Sheets,Raw Material,WH02,Delhi North,584,200,800,0,45,26280.0
+2024-06,P003,Plastic Sheets,Raw Material,WH03,Bangalore South,426,200,800,0,45,19170.0
+2024-06,P003,Plastic Sheets,Raw Material,WH04,Chennai East,191,200,800,1,45,8595.0
+2024-06,P004,Rubber Gaskets,Component,WH01,Mumbai Central,2721,1000,4000,0,12,32652.0
+2024-06,P004,Rubber Gaskets,Component,WH02,Delhi North,2737,1000,4000,0,12,32844.0
+2024-06,P004,Rubber Gaskets,Component,WH03,Bangalore South,350,1000,4000,1,12,4200.0
+2024-06,P004,Rubber Gaskets,Component,WH04,Chennai East,2144,1000,4000,0,12,25728.0
+2024-06,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,738,400,1600,0,95,70110.0
+2024-06,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,138,400,1600,1,95,13110.0
+2024-06,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,1077,400,1600,0,95,102315.0
+2024-06,P005,Aluminum Sheets,Raw Material,WH04,Chennai East,1114,400,1600,0,95,105830.0
+2024-06,P006,Circuit Boards,Component,WH01,Mumbai Central,519,150,600,0,340,176460.0
+2024-06,P006,Circuit Boards,Component,WH02,Delhi North,519,150,600,0,340,176460.0
+2024-06,P006,Circuit Boards,Component,WH03,Bangalore South,567,150,600,0,340,192780.0
+2024-06,P006,Circuit Boards,Component,WH04,Chennai East,20,150,600,1,340,6800.0
+2024-06,P007,Glass Panels,Raw Material,WH01,Mumbai Central,399,250,1000,0,75,29925.0
+2024-06,P007,Glass Panels,Raw Material,WH02,Delhi North,894,250,1000,0,75,67050.0
+2024-06,P007,Glass Panels,Raw Material,WH03,Bangalore South,481,250,1000,0,75,36075.0
+2024-06,P007,Glass Panels,Raw Material,WH04,Chennai East,44,250,1000,1,75,3300.0
+2024-06,P008,Bolt Sets,Fastener,WH01,Mumbai Central,5207,2000,8000,0,8,41656.0
+2024-06,P008,Bolt Sets,Fastener,WH02,Delhi North,3169,2000,8000,0,8,25352.0
+2024-06,P008,Bolt Sets,Fastener,WH03,Bangalore South,3058,2000,8000,0,8,24464.0
+2024-06,P008,Bolt Sets,Fastener,WH04,Chennai East,2077,2000,8000,0,8,16616.0
+2024-06,P009,Hydraulic Pipes,Component,WH01,Mumbai Central,382,100,400,0,180,68760.0
+2024-06,P009,Hydraulic Pipes,Component,WH02,Delhi North,8,100,400,1,180,1440.0
+2024-06,P009,Hydraulic Pipes,Component,WH03,Bangalore South,182,100,400,0,180,32760.0
+2024-06,P009,Hydraulic Pipes,Component,WH04,Chennai East,34,100,400,1,180,6120.0
+2024-06,P010,Electronic Sensors,Component,WH01,Mumbai Central,353,200,800,0,450,158850.0
+2024-06,P010,Electronic Sensors,Component,WH02,Delhi North,246,200,800,0,450,110700.0
+2024-06,P010,Electronic Sensors,Component,WH03,Bangalore South,750,200,800,0,450,337500.0
+2024-06,P010,Electronic Sensors,Component,WH04,Chennai East,672,200,800,0,450,302400.0
+2024-07,P001,Steel Rods,Raw Material,WH01,Mumbai Central,1286,500,2000,0,85,109310.0
+2024-07,P001,Steel Rods,Raw Material,WH02,Delhi North,212,500,2000,1,85,18020.0
+2024-07,P001,Steel Rods,Raw Material,WH03,Bangalore South,1580,500,2000,0,85,134300.0
+2024-07,P001,Steel Rods,Raw Material,WH04,Chennai East,1191,500,2000,0,85,101235.0
+2024-07,P002,Copper Wire,Raw Material,WH01,Mumbai Central,680,300,1200,0,120,81600.0
+2024-07,P002,Copper Wire,Raw Material,WH02,Delhi North,273,300,1200,1,120,32760.0
+2024-07,P002,Copper Wire,Raw Material,WH03,Bangalore South,90,300,1200,1,120,10800.0
+2024-07,P002,Copper Wire,Raw Material,WH04,Chennai East,721,300,1200,0,120,86520.0
+2024-07,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,559,200,800,0,45,25155.0
+2024-07,P003,Plastic Sheets,Raw Material,WH02,Delhi North,346,200,800,0,45,15570.0
+2024-07,P003,Plastic Sheets,Raw Material,WH03,Bangalore South,658,200,800,0,45,29610.0
+2024-07,P003,Plastic Sheets,Raw Material,WH04,Chennai East,179,200,800,1,45,8055.0
+2024-07,P004,Rubber Gaskets,Component,WH01,Mumbai Central,3401,1000,4000,0,12,40812.0
+2024-07,P004,Rubber Gaskets,Component,WH02,Delhi North,3191,1000,4000,0,12,38292.0
+2024-07,P004,Rubber Gaskets,Component,WH03,Bangalore South,2804,1000,4000,0,12,33648.0
+2024-07,P004,Rubber Gaskets,Component,WH04,Chennai East,1903,1000,4000,0,12,22836.0
+2024-07,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,1424,400,1600,0,95,135280.0
+2024-07,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,980,400,1600,0,95,93100.0
+2024-07,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,1293,400,1600,0,95,122835.0
+2024-07,P005,Aluminum Sheets,Raw Material,WH04,Chennai East,373,400,1600,1,95,35435.0
+2024-07,P006,Circuit Boards,Component,WH01,Mumbai Central,138,150,600,1,340,46920.0
+2024-07,P006,Circuit Boards,Component,WH02,Delhi North,64,150,600,1,340,21760.0
+2024-07,P006,Circuit Boards,Component,WH03,Bangalore South,468,150,600,0,340,159120.0
+2024-07,P006,Circuit Boards,Component,WH04,Chennai East,37,150,600,1,340,12580.0
+2024-07,P007,Glass Panels,Raw Material,WH01,Mumbai Central,300,250,1000,0,75,22500.0
+2024-07,P007,Glass Panels,Raw Material,WH02,Delhi North,206,250,1000,1,75,15450.0
+2024-07,P007,Glass Panels,Raw Material,WH03,Bangalore South,44,250,1000,1,75,3300.0
+2024-07,P007,Glass Panels,Raw Material,WH04,Chennai East,810,250,1000,0,75,60750.0
+2024-07,P008,Bolt Sets,Fastener,WH01,Mumbai Central,1634,2000,8000,1,8,13072.0
+2024-07,P008,Bolt Sets,Fastener,WH02,Delhi North,7256,2000,8000,0,8,58048.0
+2024-07,P008,Bolt Sets,Fastener,WH03,Bangalore South,343,2000,8000,1,8,2744.0
+2024-07,P008,Bolt Sets,Fastener,WH04,Chennai East,2585,2000,8000,0,8,20680.0
+2024-07,P009,Hydraulic Pipes,Component,WH01,Mumbai Central,158,100,400,0,180,28440.0
+2024-07,P009,Hydraulic Pipes,Component,WH02,Delhi North,263,100,400,0,180,47340.0
+2024-07,P009,Hydraulic Pipes,Component,WH03,Bangalore South,203,100,400,0,180,36540.0
+2024-07,P009,Hydraulic Pipes,Component,WH04,Chennai East,278,100,400,0,180,50040.0
+2024-07,P010,Electronic Sensors,Component,WH01,Mumbai Central,484,200,800,0,450,217800.0
+2024-07,P010,Electronic Sensors,Component,WH02,Delhi North,259,200,800,0,450,116550.0
+2024-07,P010,Electronic Sensors,Component,WH03,Bangalore South,37,200,800,1,450,16650.0
+2024-07,P010,Electronic Sensors,Component,WH04,Chennai East,771,200,800,0,450,346950.0
+2024-08,P001,Steel Rods,Raw Material,WH01,Mumbai Central,1324,500,2000,0,85,112540.0
+2024-08,P001,Steel Rods,Raw Material,WH02,Delhi North,391,500,2000,1,85,33235.0
+2024-08,P001,Steel Rods,Raw Material,WH03,Bangalore South,585,500,2000,0,85,49725.0
+2024-08,P001,Steel Rods,Raw Material,WH04,Chennai East,731,500,2000,0,85,62135.0
+2024-08,P002,Copper Wire,Raw Material,WH01,Mumbai Central,97,300,1200,1,120,11640.0
+2024-08,P002,Copper Wire,Raw Material,WH02,Delhi North,679,300,1200,0,120,81480.0
+2024-08,P002,Copper Wire,Raw Material,WH03,Bangalore South,559,300,1200,0,120,67080.0
+2024-08,P002,Copper Wire,Raw Material,WH04,Chennai East,254,300,1200,1,120,30480.0
+2024-08,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,376,200,800,0,45,16920.0
+2024-08,P003,Plastic Sheets,Raw Material,WH02,Delhi North,447,200,800,0,45,20115.0
+2024-08,P003,Plastic Sheets,Raw Material,WH03,Bangalore South,409,200,800,0,45,18405.0
+2024-08,P003,Plastic Sheets,Raw Material,WH04,Chennai East,761,200,800,0,45,34245.0
+2024-08,P004,Rubber Gaskets,Component,WH01,Mumbai Central,1801,1000,4000,0,12,21612.0
+2024-08,P004,Rubber Gaskets,Component,WH02,Delhi North,3664,1000,4000,0,12,43968.0
+2024-08,P004,Rubber Gaskets,Component,WH03,Bangalore South,3917,1000,4000,0,12,47004.0
+2024-08,P004,Rubber Gaskets,Component,WH04,Chennai East,1583,1000,4000,0,12,18996.0
+2024-08,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,694,400,1600,0,95,65930.0
+2024-08,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,382,400,1600,1,95,36290.0
+2024-08,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,1016,400,1600,0,95,96520.0
+2024-08,P005,Aluminum Sheets,Raw Material,WH04,Chennai East,1417,400,1600,0,95,134615.0
+2024-08,P006,Circuit Boards,Component,WH01,Mumbai Central,509,150,600,0,340,173060.0
+2024-08,P006,Circuit Boards,Component,WH02,Delhi North,376,150,600,0,340,127840.0
+2024-08,P006,Circuit Boards,Component,WH03,Bangalore South,531,150,600,0,340,180540.0
+2024-08,P006,Circuit Boards,Component,WH04,Chennai East,273,150,600,0,340,92820.0
+2024-08,P007,Glass Panels,Raw Material,WH01,Mumbai Central,820,250,1000,0,75,61500.0
+2024-08,P007,Glass Panels,Raw Material,WH02,Delhi North,84,250,1000,1,75,6300.0
+2024-08,P007,Glass Panels,Raw Material,WH03,Bangalore South,744,250,1000,0,75,55800.0
+2024-08,P007,Glass Panels,Raw Material,WH04,Chennai East,434,250,1000,0,75,32550.0
+2024-08,P008,Bolt Sets,Fastener,WH01,Mumbai Central,646,2000,8000,1,8,5168.0
+2024-08,P008,Bolt Sets,Fastener,WH02,Delhi North,3527,2000,8000,0,8,28216.0
+2024-08,P008,Bolt Sets,Fastener,WH03,Bangalore South,4935,2000,8000,0,8,39480.0
+2024-08,P008,Bolt Sets,Fastener,WH04,Chennai East,6736,2000,8000,0,8,53888.0
+2024-08,P009,Hydraulic Pipes,Component,WH01,Mumbai Central,92,100,400,1,180,16560.0
+2024-08,P009,Hydraulic Pipes,Component,WH02,Delhi North,279,100,400,0,180,50220.0
+2024-08,P009,Hydraulic Pipes,Component,WH03,Bangalore South,150,100,400,0,180,27000.0
+2024-08,P009,Hydraulic Pipes,Component,WH04,Chennai East,164,100,400,0,180,29520.0
+2024-08,P010,Electronic Sensors,Component,WH01,Mumbai Central,105,200,800,1,450,47250.0
+2024-08,P010,Electronic Sensors,Component,WH02,Delhi North,81,200,800,1,450,36450.0
+2024-08,P010,Electronic Sensors,Component,WH03,Bangalore South,335,200,800,0,450,150750.0
+2024-08,P010,Electronic Sensors,Component,WH04,Chennai East,676,200,800,0,450,304200.0
+2024-09,P001,Steel Rods,Raw Material,WH01,Mumbai Central,605,500,2000,0,85,51425.0
+2024-09,P001,Steel Rods,Raw Material,WH02,Delhi North,627,500,2000,0,85,53295.0
+2024-09,P001,Steel Rods,Raw Material,WH03,Bangalore South,913,500,2000,0,85,77605.0
+2024-09,P001,Steel Rods,Raw Material,WH04,Chennai East,1234,500,2000,0,85,104890.0
+2024-09,P002,Copper Wire,Raw Material,WH01,Mumbai Central,872,300,1200,0,120,104640.0
+2024-09,P002,Copper Wire,Raw Material,WH02,Delhi North,341,300,1200,0,120,40920.0
+2024-09,P002,Copper Wire,Raw Material,WH03,Bangalore South,909,300,1200,0,120,109080.0
+2024-09,P002,Copper Wire,Raw Material,WH04,Chennai East,719,300,1200,0,120,86280.0
+2024-09,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,457,200,800,0,45,20565.0
+2024-09,P003,Plastic Sheets,Raw Material,WH02,Delhi North,43,200,800,1,45,1935.0
+2024-09,P003,Plastic Sheets,Raw Material,WH03,Bangalore South,744,200,800,0,45,33480.0
+2024-09,P003,Plastic Sheets,Raw Material,WH04,Chennai East,361,200,800,0,45,16245.0
+2024-09,P004,Rubber Gaskets,Component,WH01,Mumbai Central,2518,1000,4000,0,12,30216.0
+2024-09,P004,Rubber Gaskets,Component,WH02,Delhi North,1781,1000,4000,0,12,21372.0
+2024-09,P004,Rubber Gaskets,Component,WH03,Bangalore South,1124,1000,4000,0,12,13488.0
+2024-09,P004,Rubber Gaskets,Component,WH04,Chennai East,2619,1000,4000,0,12,31428.0
+2024-09,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,117,400,1600,1,95,11115.0
+2024-09,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,153,400,1600,1,95,14535.0
+2024-09,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,1374,400,1600,0,95,130530.0
+2024-09,P005,Aluminum Sheets,Raw Material,WH04,Chennai East,1305,400,1600,0,95,123975.0
+2024-09,P006,Circuit Boards,Component,WH01,Mumbai Central,415,150,600,0,340,141100.0
+2024-09,P006,Circuit Boards,Component,WH02,Delhi North,372,150,600,0,340,126480.0
+2024-09,P006,Circuit Boards,Component,WH03,Bangalore South,525,150,600,0,340,178500.0
+2024-09,P006,Circuit Boards,Component,WH04,Chennai East,163,150,600,0,340,55420.0
+2024-09,P007,Glass Panels,Raw Material,WH01,Mumbai Central,975,250,1000,0,75,73125.0
+2024-09,P007,Glass Panels,Raw Material,WH02,Delhi North,31,250,1000,1,75,2325.0
+2024-09,P007,Glass Panels,Raw Material,WH03,Bangalore South,146,250,1000,1,75,10950.0
+2024-09,P007,Glass Panels,Raw Material,WH04,Chennai East,869,250,1000,0,75,65175.0
+2024-09,P008,Bolt Sets,Fastener,WH01,Mumbai Central,4977,2000,8000,0,8,39816.0
+2024-09,P008,Bolt Sets,Fastener,WH02,Delhi North,5554,2000,8000,0,8,44432.0
+2024-09,P008,Bolt Sets,Fastener,WH03,Bangalore South,6400,2000,8000,0,8,51200.0
+2024-09,P008,Bolt Sets,Fastener,WH04,Chennai East,3589,2000,8000,0,8,28712.0
+2024-09,P009,Hydraulic Pipes,Component,WH01,Mumbai Central,17,100,400,1,180,3060.0
+2024-09,P009,Hydraulic Pipes,Component,WH02,Delhi North,64,100,400,1,180,11520.0
+2024-09,P009,Hydraulic Pipes,Component,WH03,Bangalore South,34,100,400,1,180,6120.0
+2024-09,P009,Hydraulic Pipes,Component,WH04,Chennai East,120,100,400,0,180,21600.0
+2024-09,P010,Electronic Sensors,Component,WH01,Mumbai Central,797,200,800,0,450,358650.0
+2024-09,P010,Electronic Sensors,Component,WH02,Delhi North,660,200,800,0,450,297000.0
+2024-09,P010,Electronic Sensors,Component,WH03,Bangalore South,375,200,800,0,450,168750.0
+2024-09,P010,Electronic Sensors,Component,WH04,Chennai East,370,200,800,0,450,166500.0
+2024-10,P001,Steel Rods,Raw Material,WH01,Mumbai Central,784,500,2000,0,85,66640.0
+2024-10,P001,Steel Rods,Raw Material,WH02,Delhi North,1944,500,2000,0,85,165240.0
+2024-10,P001,Steel Rods,Raw Material,WH03,Bangalore South,1161,500,2000,0,85,98685.0
+2024-10,P001,Steel Rods,Raw Material,WH04,Chennai East,66,500,2000,1,85,5610.0
+2024-10,P002,Copper Wire,Raw Material,WH01,Mumbai Central,314,300,1200,0,120,37680.0
+2024-10,P002,Copper Wire,Raw Material,WH02,Delhi North,921,300,1200,0,120,110520.0
+2024-10,P002,Copper Wire,Raw Material,WH03,Bangalore South,759,300,1200,0,120,91080.0
+2024-10,P002,Copper Wire,Raw Material,WH04,Chennai East,761,300,1200,0,120,91320.0
+2024-10,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,454,200,800,0,45,20430.0
+2024-10,P003,Plastic Sheets,Raw Material,WH02,Delhi North,781,200,800,0,45,35145.0
+2024-10,P003,Plastic Sheets,Raw Material,WH03,Bangalore South,78,200,800,1,45,3510.0
+2024-10,P003,Plastic Sheets,Raw Material,WH04,Chennai East,587,200,800,0,45,26415.0
+2024-10,P004,Rubber Gaskets,Component,WH01,Mumbai Central,563,1000,4000,1,12,6756.0
+2024-10,P004,Rubber Gaskets,Component,WH02,Delhi North,2168,1000,4000,0,12,26016.0
+2024-10,P004,Rubber Gaskets,Component,WH03,Bangalore South,1503,1000,4000,0,12,18036.0
+2024-10,P004,Rubber Gaskets,Component,WH04,Chennai East,1630,1000,4000,0,12,19560.0
+2024-10,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,643,400,1600,0,95,61085.0
+2024-10,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,1330,400,1600,0,95,126350.0
+2024-10,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,570,400,1600,0,95,54150.0
+2024-10,P005,Aluminum Sheets,Raw Material,WH04,Chennai East,511,400,1600,0,95,48545.0
+2024-10,P006,Circuit Boards,Component,WH01,Mumbai Central,116,150,600,1,340,39440.0
+2024-10,P006,Circuit Boards,Component,WH02,Delhi North,26,150,600,1,340,8840.0
+2024-10,P006,Circuit Boards,Component,WH03,Bangalore South,190,150,600,0,340,64600.0
+2024-10,P006,Circuit Boards,Component,WH04,Chennai East,511,150,600,0,340,173740.0
+2024-10,P007,Glass Panels,Raw Material,WH01,Mumbai Central,530,250,1000,0,75,39750.0
+2024-10,P007,Glass Panels,Raw Material,WH02,Delhi North,396,250,1000,0,75,29700.0
+2024-10,P007,Glass Panels,Raw Material,WH03,Bangalore South,935,250,1000,0,75,70125.0
+2024-10,P007,Glass Panels,Raw Material,WH04,Chennai East,575,250,1000,0,75,43125.0
+2024-10,P008,Bolt Sets,Fastener,WH01,Mumbai Central,964,2000,8000,1,8,7712.0
+2024-10,P008,Bolt Sets,Fastener,WH02,Delhi North,2144,2000,8000,0,8,17152.0
+2024-10,P008,Bolt Sets,Fastener,WH03,Bangalore South,6348,2000,8000,0,8,50784.0
+2024-10,P008,Bolt Sets,Fastener,WH04,Chennai East,2132,2000,8000,0,8,17056.0
+2024-10,P009,Hydraulic Pipes,Component,WH01,Mumbai Central,360,100,400,0,180,64800.0
+2024-10,P009,Hydraulic Pipes,Component,WH02,Delhi North,228,100,400,0,180,41040.0
+2024-10,P009,Hydraulic Pipes,Component,WH03,Bangalore South,109,100,400,0,180,19620.0
+2024-10,P009,Hydraulic Pipes,Component,WH04,Chennai East,313,100,400,0,180,56340.0
+2024-10,P010,Electronic Sensors,Component,WH01,Mumbai Central,292,200,800,0,450,131400.0
+2024-10,P010,Electronic Sensors,Component,WH02,Delhi North,710,200,800,0,450,319500.0
+2024-10,P010,Electronic Sensors,Component,WH03,Bangalore South,502,200,800,0,450,225900.0
+2024-10,P010,Electronic Sensors,Component,WH04,Chennai East,204,200,800,0,450,91800.0
+2024-11,P001,Steel Rods,Raw Material,WH01,Mumbai Central,251,500,2000,1,85,21335.0
+2024-11,P001,Steel Rods,Raw Material,WH02,Delhi North,277,500,2000,1,85,23545.0
+2024-11,P001,Steel Rods,Raw Material,WH03,Bangalore South,1746,500,2000,0,85,148410.0
+2024-11,P001,Steel Rods,Raw Material,WH04,Chennai East,151,500,2000,1,85,12835.0
+2024-11,P002,Copper Wire,Raw Material,WH01,Mumbai Central,925,300,1200,0,120,111000.0
+2024-11,P002,Copper Wire,Raw Material,WH02,Delhi North,353,300,1200,0,120,42360.0
+2024-11,P002,Copper Wire,Raw Material,WH03,Bangalore South,911,300,1200,0,120,109320.0
+2024-11,P002,Copper Wire,Raw Material,WH04,Chennai East,179,300,1200,1,120,21480.0
+2024-11,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,698,200,800,0,45,31410.0
+2024-11,P003,Plastic Sheets,Raw Material,WH02,Delhi North,327,200,800,0,45,14715.0
+2024-11,P003,Plastic Sheets,Raw Material,WH03,Bangalore South,683,200,800,0,45,30735.0
+2024-11,P003,Plastic Sheets,Raw Material,WH04,Chennai East,355,200,800,0,45,15975.0
+2024-11,P004,Rubber Gaskets,Component,WH01,Mumbai Central,2906,1000,4000,0,12,34872.0
+2024-11,P004,Rubber Gaskets,Component,WH02,Delhi North,265,1000,4000,1,12,3180.0
+2024-11,P004,Rubber Gaskets,Component,WH03,Bangalore South,2252,1000,4000,0,12,27024.0
+2024-11,P004,Rubber Gaskets,Component,WH04,Chennai East,2220,1000,4000,0,12,26640.0
+2024-11,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,594,400,1600,0,95,56430.0
+2024-11,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,614,400,1600,0,95,58330.0
+2024-11,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,322,400,1600,1,95,30590.0
+2024-11,P005,Aluminum Sheets,Raw Material,WH04,Chennai East,1457,400,1600,0,95,138415.0
+2024-11,P006,Circuit Boards,Component,WH01,Mumbai Central,178,150,600,0,340,60520.0
+2024-11,P006,Circuit Boards,Component,WH02,Delhi North,370,150,600,0,340,125800.0
+2024-11,P006,Circuit Boards,Component,WH03,Bangalore South,520,150,600,0,340,176800.0
+2024-11,P006,Circuit Boards,Component,WH04,Chennai East,229,150,600,0,340,77860.0
+2024-11,P007,Glass Panels,Raw Material,WH01,Mumbai Central,124,250,1000,1,75,9300.0
+2024-11,P007,Glass Panels,Raw Material,WH02,Delhi North,205,250,1000,1,75,15375.0
+2024-11,P007,Glass Panels,Raw Material,WH03,Bangalore South,811,250,1000,0,75,60825.0
+2024-11,P007,Glass Panels,Raw Material,WH04,Chennai East,142,250,1000,1,75,10650.0
+2024-11,P008,Bolt Sets,Fastener,WH01,Mumbai Central,1939,2000,8000,1,8,15512.0
+2024-11,P008,Bolt Sets,Fastener,WH02,Delhi North,6474,2000,8000,0,8,51792.0
+2024-11,P008,Bolt Sets,Fastener,WH03,Bangalore South,4047,2000,8000,0,8,32376.0
+2024-11,P008,Bolt Sets,Fastener,WH04,Chennai East,215,2000,8000,1,8,1720.0
+2024-11,P009,Hydraulic Pipes,Component,WH01,Mumbai Central,184,100,400,0,180,33120.0
+2024-11,P009,Hydraulic Pipes,Component,WH02,Delhi North,283,100,400,0,180,50940.0
+2024-11,P009,Hydraulic Pipes,Component,WH03,Bangalore South,293,100,400,0,180,52740.0
+2024-11,P009,Hydraulic Pipes,Component,WH04,Chennai East,188,100,400,0,180,33840.0
+2024-11,P010,Electronic Sensors,Component,WH01,Mumbai Central,478,200,800,0,450,215100.0
+2024-11,P010,Electronic Sensors,Component,WH02,Delhi North,564,200,800,0,450,253800.0
+2024-11,P010,Electronic Sensors,Component,WH03,Bangalore South,132,200,800,1,450,59400.0
+2024-11,P010,Electronic Sensors,Component,WH04,Chennai East,626,200,800,0,450,281700.0
+2024-12,P001,Steel Rods,Raw Material,WH01,Mumbai Central,1810,500,2000,0,85,153850.0
+2024-12,P001,Steel Rods,Raw Material,WH02,Delhi North,176,500,2000,1,85,14960.0
+2024-12,P001,Steel Rods,Raw Material,WH03,Bangalore South,134,500,2000,1,85,11390.0
+2024-12,P001,Steel Rods,Raw Material,WH04,Chennai East,633,500,2000,0,85,53805.0
+2024-12,P002,Copper Wire,Raw Material,WH01,Mumbai Central,815,300,1200,0,120,97800.0
+2024-12,P002,Copper Wire,Raw Material,WH02,Delhi North,980,300,1200,0,120,117600.0
+2024-12,P002,Copper Wire,Raw Material,WH03,Bangalore South,1076,300,1200,0,120,129120.0
+2024-12,P002,Copper Wire,Raw Material,WH04,Chennai East,841,300,1200,0,120,100920.0
+2024-12,P003,Plastic Sheets,Raw Material,WH01,Mumbai Central,787,200,800,0,45,35415.0
+2024-12,P003,Plastic Sheets,Raw Material,WH02,Delhi North,419,200,800,0,45,18855.0
+2024-12,P003,Plastic Sheets,Raw Material,WH03,Bangalore South,588,200,800,0,45,26460.0
+2024-12,P003,Plastic Sheets,Raw Material,WH04,Chennai East,75,200,800,1,45,3375.0
+2024-12,P004,Rubber Gaskets,Component,WH01,Mumbai Central,513,1000,4000,1,12,6156.0
+2024-12,P004,Rubber Gaskets,Component,WH02,Delhi North,3982,1000,4000,0,12,47784.0
+2024-12,P004,Rubber Gaskets,Component,WH03,Bangalore South,1298,1000,4000,0,12,15576.0
+2024-12,P004,Rubber Gaskets,Component,WH04,Chennai East,2631,1000,4000,0,12,31572.0
+2024-12,P005,Aluminum Sheets,Raw Material,WH01,Mumbai Central,151,400,1600,1,95,14345.0
+2024-12,P005,Aluminum Sheets,Raw Material,WH02,Delhi North,921,400,1600,0,95,87495.0
+2024-12,P005,Aluminum Sheets,Raw Material,WH03,Bangalore South,954,400,1600,0,95,90630.0
+2024-12,P005,Aluminum Sheets,Raw Material,WH04,Chennai East,1392,400,1600,0,95,132240.0
+2024-12,P006,Circuit Boards,Component,WH01,Mumbai Central,529,150,600,0,340,179860.0
+2024-12,P006,Circuit Boards,Component,WH02,Delhi North,352,150,600,0,340,119680.0
+2024-12,P006,Circuit Boards,Component,WH03,Bangalore South,131,150,600,1,340,44540.0
+2024-12,P006,Circuit Boards,Component,WH04,Chennai East,564,150,600,0,340,191760.0
+2024-12,P007,Glass Panels,Raw Material,WH01,Mumbai Central,655,250,1000,0,75,49125.0
+2024-12,P007,Glass Panels,Raw Material,WH02,Delhi North,601,250,1000,0,75,45075.0
+2024-12,P007,Glass Panels,Raw Material,WH03,Bangalore South,186,250,1000,1,75,13950.0
+2024-12,P007,Glass Panels,Raw Material,WH04,Chennai East,786,250,1000,0,75,58950.0
+2024-12,P008,Bolt Sets,Fastener,WH01,Mumbai Central,7915,2000,8000,0,8,63320.0
+2024-12,P008,Bolt Sets,Fastener,WH02,Delhi North,1057,2000,8000,1,8,8456.0
+2024-12,P008,Bolt Sets,Fastener,WH03,Bangalore South,3544,2000,8000,0,8,28352.0
+2024-12,P008,Bolt Sets,Fastener,WH04,Chennai East,4119,2000,8000,0,8,32952.0
+2024-12,P009,Hydraulic Pipes,Component,WH01,Mumbai Central,28,100,400,1,180,5040.0
+2024-12,P009,Hydraulic Pipes,Component,WH02,Delhi North,63,100,400,1,180,11340.0
+2024-12,P009,Hydraulic Pipes,Component,WH03,Bangalore South,265,100,400,0,180,47700.0
+2024-12,P009,Hydraulic Pipes,Component,WH04,Chennai East,78,100,400,1,180,14040.0
+2024-12,P010,Electronic Sensors,Component,WH01,Mumbai Central,311,200,800,0,450,139950.0
+2024-12,P010,Electronic Sensors,Component,WH02,Delhi North,168,200,800,1,450,75600.0
+2024-12,P010,Electronic Sensors,Component,WH03,Bangalore South,165,200,800,1,450,74250.0
+2024-12,P010,Electronic Sensors,Component,WH04,Chennai East,330,200,800,0,450,148500.0

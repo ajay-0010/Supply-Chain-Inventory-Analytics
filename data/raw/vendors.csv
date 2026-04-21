@@ -1,0 +1,9 @@
+vendor_id,vendor_name,country,rating,lead_time_days,payment_terms
+V001,TechParts Ltd,India,4.5,7,Net30
+V002,GlobalSupply Co,USA,3.8,14,Net45
+V003,QuickStock Inc,Germany,4.2,10,Net30
+V004,PrimeMaterials,China,3.5,20,Net60
+V005,SwiftVendors,Japan,4.8,5,Net15
+V006,EastTrade Corp,UK,4.0,12,Net30
+V007,NorthParts Ltd,Canada,3.9,8,Net45
+V008,SouthSupply Co,Australia,4.3,15,Net30

@@ -1,0 +1,5 @@
+warehouse_id,warehouse_name,city,capacity
+WH01,Mumbai Central,Mumbai,10000
+WH02,Delhi North,Delhi,8000
+WH03,Bangalore South,Bangalore,12000
+WH04,Chennai East,Chennai,6000

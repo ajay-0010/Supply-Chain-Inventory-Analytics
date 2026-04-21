@@ -1,0 +1,11 @@
+product_id,product_name,category,unit,unit_price,reorder_point,max_stock
+P001,Steel Rods,Raw Material,kg,85,500,2000
+P002,Copper Wire,Raw Material,meters,120,300,1200
+P003,Plastic Sheets,Raw Material,sq_m,45,200,800
+P004,Rubber Gaskets,Component,units,12,1000,4000
+P005,Aluminum Sheets,Raw Material,kg,95,400,1600
+P006,Circuit Boards,Component,units,340,150,600
+P007,Glass Panels,Raw Material,sq_m,75,250,1000
+P008,Bolt Sets,Fastener,box,8,2000,8000
+P009,Hydraulic Pipes,Component,meters,180,100,400
+P010,Electronic Sensors,Component,units,450,200,800
